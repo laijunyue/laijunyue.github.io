@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="Hexo Theme Redefine">
+    
+    <meta name="author" content="xiaolaisec">
+    <!-- preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    
+    <!--- Seo Part-->
+    
+    <link rel="canonical" href="http://laijunyue.github.io/2026/12/29/第五届中国研究生网络安全创新大赛决赛-wp/"/>
+    <meta name="robots" content="index,follow">
+    <meta name="googlebot" content="index,follow">
+    <meta name="revisit-after" content="1 days">
+    
+        <meta name="description" content="比赛时记录的不多，写WP的时候只能通过一些零碎的记忆复现了，写的不清楚的地方轻喷 AWDPAWDP3-NoteGenie源码： 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727">
+<meta property="og:type" content="article">
+<meta property="og:title" content="第五届中国研究生网络安全创新大赛决赛 WP">
+<meta property="og:url" content="http://laijunyue.github.io/2026/12/29/%E7%AC%AC%E4%BA%94%E5%B1%8A%E4%B8%AD%E5%9B%BD%E7%A0%94%E7%A9%B6%E7%94%9F%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%88%9B%E6%96%B0%E5%A4%A7%E8%B5%9B%E5%86%B3%E8%B5%9B-WP/index.html">
+<meta property="og:site_name" content="Hexo">
+<meta property="og:description" content="比赛时记录的不多，写WP的时候只能通过一些零碎的记忆复现了，写的不清楚的地方轻喷 AWDPAWDP3-NoteGenie源码： 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261229133037958.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261229133944894.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261229135934537.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261229140448777.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261228174857658.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261228174831970.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261227093711624.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261227112731387.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261229143917811.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261229144046207.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261229144014423.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261229144620524.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261229144710647.png">
+<meta property="og:image" content="http://laijunyue.github.io/images/image-20261229145002706.png">
+<meta property="article:published_time" content="2026-12-29T04:56:11.000Z">
+<meta property="article:modified_time" content="2026-12-29T06:57:11.859Z">
+<meta property="article:author" content="xiaolaisec">
+<meta property="article:tag" content="CTF">
+<meta property="article:tag" content="PHP">
+<meta property="article:tag" content="Python">
+<meta property="article:tag" content="AWDP">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="http://laijunyue.github.io/images/image-20261229133037958.png">
+    
+    
+    <!--- Icon Part-->
+    <link rel="icon" type="image/png" href="/images/background.jpg" sizes="192x192">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/background.jpg">
+    <meta name="theme-color" content="#A31F34">
+    <link rel="shortcut icon" href="/images/background.jpg">
+    <!--- Page Info-->
+    
+    <title>
+        
+            第五届中国研究生网络安全创新大赛决赛 WP -
+        
+        Welcome to xiaolaisec&#39;s blog
+    </title>
+
+    
+<link rel="stylesheet" href="/fonts/Chillax/chillax.css">
+
+
+    
+        <style>
+    :root {
+        --preloader-background-color: #fff;
+        --preloader-text-color: #000;
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root {
+            --preloader-background-color: #202124;
+            --preloader-text-color: #fff;
+        }
+    }
+
+    @media (prefers-color-scheme: light) {
+        :root {
+            --preloader-background-color: #fff;
+            --preloader-text-color: #000;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .ml13 {
+            font-size: 2.6rem !important; /* Adjust this value as needed */
+        }
+    }
+
+    .preloader {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem; /* Tailwind 'gap-4' is 1rem */
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        padding: 12px;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh; /* 'h-screen' is 100% of the viewport height */
+        background-color: var(--preloader-background-color);
+        z-index: 1100; /* 'z-[1100]' sets the z-index */
+        transition: opacity 0.2s ease-in-out;
+    }
+
+    .ml13 {
+        font-size: 3.2rem;
+        /* text-transform: uppercase; */
+        color: var(--preloader-text-color);
+        letter-spacing: -1px;
+        font-weight: 500;
+        font-family: 'Chillax-Variable', sans-serif;
+        text-align: center;
+    }
+
+    .ml13 .word {
+        display: inline-flex;
+        flex-wrap: wrap;
+        white-space: nowrap;
+    }
+
+    .ml13 .letter {
+        display: inline-block;
+        line-height: 1em;
+    }
+</style>
+
+<div class="preloader">
+    
+<script src="/js/libs/anime.min.js"></script>
+
+    <h1 class="ml13">
+        Welcome to xiaolaisec&#39;s blog
+    </h1>
+    <script>
+        var textWrapper = document.querySelector('.ml13');
+        // Split text into words
+        var words = textWrapper.textContent.trim().split(' ');
+
+        // Clear the existing content
+        textWrapper.innerHTML = '';
+
+        // Wrap each word and its letters in spans
+        words.forEach(function(word) {
+            var wordSpan = document.createElement('span');
+            wordSpan.classList.add('word');
+            wordSpan.innerHTML = word.replace(/\S/g, "<span class='letter'>$&</span>");
+            textWrapper.appendChild(wordSpan);
+            textWrapper.appendChild(document.createTextNode(' ')); // Add space between words
+        });
+
+
+        anime.timeline({loop: true})
+            .add({
+                targets: '.ml13 .letter',
+                translateY: [100,0],
+                translateZ: 0,
+                opacity: [0,1],
+                easing: "easeOutExpo",
+                duration: 1400,
+                delay: (el, i) => 300 + 30 * i
+            }).add({
+            targets: '.ml13 .letter',
+            translateY: [0,-100],
+            opacity: [1,0],
+            easing: "easeInExpo",
+            duration: 1200,
+            delay: (el, i) => 100 + 30 * i
+        });
+
+        let themeStatus = JSON.parse(localStorage.getItem('REDEFINE-THEME-STATUS'))?.isDark;
+
+        // If the theme status is not found in local storage, check the preferred color scheme
+        if (themeStatus === undefined || themeStatus === null) {
+            if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                themeStatus = 'dark';
+            } else {
+                themeStatus = 'light';
+            }
+        }
+
+        // Now you can use the themeStatus variable in your code
+        if (themeStatus) {
+            document.documentElement.style.setProperty('--preloader-background-color', '#202124');
+            document.documentElement.style.setProperty('--preloader-text-color', '#fff');
+        } else {
+            document.documentElement.style.setProperty('--preloader-background-color', '#fff');
+            document.documentElement.style.setProperty('--preloader-text-color', '#000');
+        }
+
+        window.addEventListener('load', function () {
+            hidePreloaderAfterTimeout(1000); // Hide after 1000 milliseconds once the window has loaded
+        });
+
+        // Backup failsafe: Hide preloader after a maximum of 5000 milliseconds, regardless of the window load event
+        hidePreloaderAfterTimeout(5000);
+
+        function hidePreloaderAfterTimeout(delay) {
+            setTimeout(function () {
+                var preloader = document.querySelector('.preloader');
+                preloader.style.opacity = '0';
+                setTimeout(function () {
+                    preloader.style.display = 'none';
+                }, 200);
+            }, delay);
+        }
+    </script>
+</div>
+    
+
+    
+<link rel="stylesheet" href="/css/style.css">
+
+
+    
+        
+<link rel="stylesheet" href="/assets/build/styles.css">
+
+    
+
+    
+<link rel="stylesheet" href="/fonts/fonts.css">
+
+    
+<link rel="stylesheet" href="/fonts/Satoshi/satoshi.css">
+
+    <!--- Font Part-->
+    
+    
+    
+    
+
+    <!--- Inject Part-->
+    
+    <script id="hexo-configurations">
+    window.config = {"hostname":"laijunyue.github.io","root":"/","language":"en"};
+    window.theme = {"articles":{"style":{"font_size":"16px","line_height":1.5,"image_border_radius":"14px","image_alignment":"center","image_caption":false,"link_icon":true,"title_alignment":"left","delete_mask":false,"headings_top_spacing":{"h1":"3.2rem","h2":"2.4rem","h3":"1.9rem","h4":"1.6rem","h5":"1.4rem","h6":"1.3rem"}},"word_count":{"enable":true,"count":true,"min2read":true},"author_label":{"enable":true,"auto":false,"list":[]},"code_block":{"copy":true,"style":"mac","font":{"enable":false,"family":null,"url":null},"highlight_theme":{"light":"github","dark":"vs2015"}},"toc":{"enable":true,"max_depth":6,"number":false,"expand":true,"init_open":true},"copyright":{"enable":true,"default":"cc_by_nc_sa"},"lazyload":true,"recommendation":{"enable":false,"title":"推荐阅读","limit":3,"mobile_limit":2,"placeholder":"/images/wallhaven-wqery6-light.webp","skip_dirs":[]},"pangu_js":false},"colors":{"primary":"#A31F34","secondary":null,"default_mode":"light"},"global":{"fonts":{"chinese":{"enable":false,"family":null,"url":null},"english":{"enable":false,"family":null,"url":null},"title":{"enable":false,"family":null,"url":null}},"content_max_width":"1000px","sidebar_width":"210px","hover":{"shadow":true,"scale":false},"scroll_progress":{"bar":false,"percentage":true},"website_counter":{"url":"https://cn.vercount.one/js","enable":true,"site_pv":true,"site_uv":true,"post_pv":true},"single_page":true,"preloader":{"enable":false,"custom_message":null},"open_graph":{"enable":true,"image":"/images/redefine-og.webp","description":"Hexo Theme Redefine, Redefine Your Hexo Journey."},"google_analytics":{"enable":false,"id":null},"side_tools":{"gear_rotation":true,"auto_expand":false}},"home_banner":{"enable":true,"style":"fixed","image":{"light":"/images/background.jpg","dark":"/images/wallhaven-wqery6-dark.webp"},"title":"xiaolaisec's blog","subtitle":{"text":["欢迎来到我的博客(｡･∀･)ﾉﾞ","悟已往之不谏，知来者之可追...","随心所欲地享受每一天\\(￣︶￣*\\))","随时随地，浏览记录O(∩_∩)O","如果喜欢，建议给个支持( •̀ ω •́ )✧","喜欢的话，留个言好嘛(oﾟvﾟ)ノ","你有建议？反馈作者(●^◡^●)","文字正在不断轮换(*￣3￣)╭","正在努力更新博客(ง •_•)ง","正在不断努力改善博客中ε=( o｀ω′)ノ"],"hitokoto":{"enable":false,"api":"https://v1.hitokoto.cn","show_author":false},"typing_speed":100,"backing_speed":80,"starting_delay":500,"backing_delay":1500,"loop":true,"smart_backspace":true},"text_color":{"light":"#fff","dark":"#d1d1b6"},"text_style":{"title_size":"2.8rem","subtitle_size":"1.5rem","line_height":1.2},"custom_font":{"enable":false,"family":null,"url":null},"social_links":{"enable":false,"links":{"github":null,"instagram":null,"zhihu":null,"twitter":null,"email":null},"qrs":{"weixin":null},"style":"default"}},"plugins":{"feed":{"enable":false},"aplayer":{"enable":false,"type":"fixed","audios":[{"name":null,"artist":null,"url":null,"cover":null,"lrc":null}]},"mermaid":{"enable":false,"version":"11.4.1"}},"version":"2.6.0","navbar":{"auto_hide":false,"color":{"left":"#f78736","right":"#367df7","transparency":35},"links":{"Home":{"path":"/","icon":"fa-regular fa-house"}},"search":{"enable":false,"preload":true},"width":{"home":"1200px","pages":"1000px"}},"page_templates":{"friends_column":2,"tags_style":"blur"},"home":{"sidebar":{"enable":true,"position":"left","first_item":"menu","announcement":null,"links":null,"show_on_mobile":true},"article_date_format":"auto","categories":{"enable":true,"limit":3},"tags":{"enable":true,"limit":3},"excerpt_length":200},"footerStart":"2022/8/17 11:45:14"};
+    window.lang_ago = {"second":"%s seconds ago","minute":"%s minutes ago","hour":"%s hours ago","day":"%s days ago","week":"%s weeks ago","month":"%s months ago","year":"%s years ago"};
+    window.data = {"masonry":false};
+  </script>
+    
+    <!--- Fontawesome Part-->
+    
+<link rel="stylesheet" href="/fontawesome/fontawesome.min.css">
+
+    
+<link rel="stylesheet" href="/fontawesome/brands.min.css">
+
+    
+<link rel="stylesheet" href="/fontawesome/solid.min.css">
+
+    
+<link rel="stylesheet" href="/fontawesome/regular.min.css">
+
+    
+    
+    
+    
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+
+<body>
+<div class="progress-bar-container">
+    
+
+    
+        <span class="pjax-progress-bar"></span>
+<!--        <span class="swup-progress-icon">-->
+<!--            <i class="fa-solid fa-circle-notch fa-spin"></i>-->
+<!--        </span>-->
+    
+</div>
+
+
+<main class="page-container" id="swup">
+
+    
+
+    <div class="main-content-container">
+
+
+        <div class="main-content-header">
+            <header class="navbar-container">
+
+    <div class="navbar-content">
+        <div class="left">
+            
+            <a class="logo-title" href="/">
+                
+                Welcome to xiaolaisec&#39;s blog
+                
+            </a>
+        </div>
+
+        <div class="right">
+            <!-- PC -->
+            <div class="desktop">
+                <ul class="navbar-list">
+                    
+                        
+                            
+
+                            <li class="navbar-item">
+                                <!-- Menu -->
+                                <a class=""
+                                   href="/"
+                                        >
+                                    <i class="fa-regular fa-house fa-fw"></i>
+                                    HOME
+                                    
+                                </a>
+
+                                <!-- Submenu -->
+                                
+                            </li>
+                    
+                    
+                </ul>
+            </div>
+            <!-- Mobile -->
+            <div class="mobile">
+                
+                <div class="icon-item navbar-bar">
+                    <div class="navbar-bar-middle"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="navbar-drawer h-screen w-full absolute top-0 left-0 bg-background-color flex flex-col justify-between">
+        <ul class="drawer-navbar-list flex flex-col px-4 justify-center items-start">
+            
+                
+                    
+
+                    <li class="drawer-navbar-item text-base my-1.5 flex flex-col w-full">
+                        
+                        <a class="py-1.5 px-2 flex flex-row items-center justify-between gap-1 hover:!text-primary active:!text-primary text-2xl font-semibold group border-b border-border-color hover:border-primary w-full "
+                           href="/"
+                        >
+                            <span>
+                                HOME
+                            </span>
+                            
+                                <i class="fa-regular fa-house fa-sm fa-fw"></i>
+                            
+                        </a>
+                        
+
+                        
+                    </li>
+            
+        </ul>
+
+        <div class="statistics flex justify-around my-2.5">
+    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">22</div>
+        <div class="label text-third-text-color text-sm">Tags</div>
+    </a>
+    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">0</div>
+        <div class="label text-third-text-color text-sm">Categories</div>
+    </a>
+    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">49</div>
+        <div class="label text-third-text-color text-sm">Posts</div>
+    </a>
+</div>
+    </div>
+
+    <div class="window-mask"></div>
+
+</header>
+
+
+        </div>
+
+        <div class="main-content-body">
+
+            
+
+            <div class="main-content">
+
+                
+                    <div class="post-page-container flex relative justify-between box-border w-full h-full">
+    <div class="article-content-container">
+
+        <div class="article-title relative w-full">
+            
+                <div class="w-full flex items-center pt-6 justify-start">
+                    <h1 class="article-title-regular text-second-text-color text-4xl md:text-6xl font-bold px-2 sm:px-6 md:px-8 py-3">第五届中国研究生网络安全创新大赛决赛 WP</h1>
+                </div>
+            
+            </div>
+
+        
+            <div class="article-header flex flex-row gap-2 items-center px-2 sm:px-6 md:px-8">
+                <div class="avatar w-[46px] h-[46px] flex-shrink-0 rounded-medium border border-border-color p-[1px]">
+                    <img src="/images/xiaolai.jpg">
+                </div>
+                <div class="info flex flex-col justify-between">
+                    <div class="author flex items-center">
+                        <span class="name text-default-text-color text-lg font-semibold">xiaolaisec</span>
+                        
+                            <span class="author-label ml-1.5 text-xs px-2 py-0.5 rounded-small text-third-text-color border border-shadow-color-1">Lv4</span>
+                        
+                    </div>
+                    <div class="meta-info">
+                        <div class="article-meta-info">
+    <span class="article-date article-meta-item">
+        <i class="fa-regular fa-pen-fancy"></i>&nbsp;
+        <span class="desktop">2026-12-29 12:56:11</span>
+        <span class="mobile">2026-12-29 12:56:11</span>
+        <span class="hover-info">Created</span>
+    </span>
+    
+        <span class="article-date article-meta-item">
+            <i class="fa-regular fa-wrench"></i>&nbsp;
+            <span class="desktop">2026-12-29 14:57:11</span>
+            <span class="mobile">2026-12-29 14:57:11</span>
+            <span class="hover-info">Updated</span>
+        </span>
+    
+
+    
+    
+        <span class="article-tags article-meta-item">
+            <i class="fa-regular fa-tags"></i>&nbsp;
+            <ul>
+                
+                    <li>
+                        <a href="/tags/CTF/">CTF</a>&nbsp;
+                    </li>
+                
+                    <li>
+                        | <a href="/tags/PHP/">PHP</a>&nbsp;
+                    </li>
+                
+                    <li>
+                        | <a href="/tags/Python/">Python</a>&nbsp;
+                    </li>
+                
+                    <li>
+                        | <a href="/tags/AWDP/">AWDP</a>&nbsp;
+                    </li>
+                
+            </ul>
+        </span>
+    
+
+    
+    
+    
+    
+        <span class="article-pv article-meta-item">
+            <i class="fa-regular fa-eye"></i>&nbsp;<span id="busuanzi_value_page_pv"></span>
+        </span>
+    
+</div>
+
+                    </div>
+                </div>
+            </div>
+        
+
+        
+
+
+        <div class="article-content markdown-body px-2 sm:px-6 md:px-8 pb-8">
+            <p>比赛时记录的不多，写WP的时候只能通过一些零碎的记忆复现了，写的不清楚的地方轻喷</p>
+<h1 id="AWDP"><a href="#AWDP" class="headerlink" title="AWDP"></a>AWDP</h1><h2 id="AWDP3-NoteGenie"><a href="#AWDP3-NoteGenie" class="headerlink" title="AWDP3-NoteGenie"></a>AWDP3-NoteGenie</h2><p>源码：</p>
+<div class="highlight-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br><span class="line">78</span><br><span class="line">79</span><br><span class="line">80</span><br><span class="line">81</span><br><span class="line">82</span><br><span class="line">83</span><br><span class="line">84</span><br><span class="line">85</span><br><span class="line">86</span><br><span class="line">87</span><br><span class="line">88</span><br><span class="line">89</span><br><span class="line">90</span><br><span class="line">91</span><br><span class="line">92</span><br><span class="line">93</span><br><span class="line">94</span><br><span class="line">95</span><br><span class="line">96</span><br><span class="line">97</span><br><span class="line">98</span><br><span class="line">99</span><br><span class="line">100</span><br><span class="line">101</span><br><span class="line">102</span><br><span class="line">103</span><br><span class="line">104</span><br><span class="line">105</span><br><span class="line">106</span><br><span class="line">107</span><br><span class="line">108</span><br><span class="line">109</span><br><span class="line">110</span><br><span class="line">111</span><br><span class="line">112</span><br><span class="line">113</span><br><span class="line">114</span><br><span class="line">115</span><br><span class="line">116</span><br><span class="line">117</span><br><span class="line">118</span><br><span class="line">119</span><br><span class="line">120</span><br><span class="line">121</span><br><span class="line">122</span><br><span class="line">123</span><br><span class="line">124</span><br><span class="line">125</span><br><span class="line">126</span><br><span class="line">127</span><br><span class="line">128</span><br><span class="line">129</span><br><span class="line">130</span><br><span class="line">131</span><br><span class="line">132</span><br><span class="line">133</span><br><span class="line">134</span><br><span class="line">135</span><br><span class="line">136</span><br><span class="line">137</span><br><span class="line">138</span><br><span class="line">139</span><br><span class="line">140</span><br><span class="line">141</span><br><span class="line">142</span><br><span class="line">143</span><br><span class="line">144</span><br><span class="line">145</span><br><span class="line">146</span><br><span class="line">147</span><br><span class="line">148</span><br><span class="line">149</span><br><span class="line">150</span><br><span class="line">151</span><br><span class="line">152</span><br><span class="line">153</span><br><span class="line">154</span><br><span class="line">155</span><br><span class="line">156</span><br><span class="line">157</span><br><span class="line">158</span><br><span class="line">159</span><br><span class="line">160</span><br><span class="line">161</span><br><span class="line">162</span><br><span class="line">163</span><br><span class="line">164</span><br><span class="line">165</span><br><span class="line">166</span><br><span class="line">167</span><br><span class="line">168</span><br><span class="line">169</span><br><span class="line">170</span><br><span class="line">171</span><br><span class="line">172</span><br><span class="line">173</span><br><span class="line">174</span><br><span class="line">175</span><br><span class="line">176</span><br><span class="line">177</span><br><span class="line">178</span><br><span class="line">179</span><br><span class="line">180</span><br><span class="line">181</span><br><span class="line">182</span><br><span class="line">183</span><br><span class="line">184</span><br><span class="line">185</span><br><span class="line">186</span><br><span class="line">187</span><br><span class="line">188</span><br><span class="line">189</span><br><span class="line">190</span><br><span class="line">191</span><br><span class="line">192</span><br><span class="line">193</span><br><span class="line">194</span><br><span class="line">195</span><br><span class="line">196</span><br><span class="line">197</span><br><span class="line">198</span><br><span class="line">199</span><br><span class="line">200</span><br><span class="line">201</span><br><span class="line">202</span><br><span class="line">203</span><br><span class="line">204</span><br><span class="line">205</span><br><span class="line">206</span><br><span class="line">207</span><br><span class="line">208</span><br><span class="line">209</span><br><span class="line">210</span><br><span class="line">211</span><br><span class="line">212</span><br><span class="line">213</span><br><span class="line">214</span><br><span class="line">215</span><br><span class="line">216</span><br><span class="line">217</span><br><span class="line">218</span><br><span class="line">219</span><br><span class="line">220</span><br><span class="line">221</span><br><span class="line">222</span><br><span class="line">223</span><br><span class="line">224</span><br><span class="line">225</span><br><span class="line">226</span><br><span class="line">227</span><br><span class="line">228</span><br><span class="line">229</span><br><span class="line">230</span><br><span class="line">231</span><br><span class="line">232</span><br><span class="line">233</span><br><span class="line">234</span><br><span class="line">235</span><br><span class="line">236</span><br><span class="line">237</span><br><span class="line">238</span><br><span class="line">239</span><br><span class="line">240</span><br><span class="line">241</span><br><span class="line">242</span><br><span class="line">243</span><br><span class="line">244</span><br><span class="line">245</span><br><span class="line">246</span><br><span class="line">247</span><br><span class="line">248</span><br><span class="line">249</span><br><span class="line">250</span><br><span class="line">251</span><br><span class="line">252</span><br><span class="line">253</span><br><span class="line">254</span><br><span class="line">255</span><br><span class="line">256</span><br><span class="line">257</span><br><span class="line">258</span><br><span class="line">259</span><br><span class="line">260</span><br><span class="line">261</span><br><span class="line">262</span><br><span class="line">263</span><br><span class="line">264</span><br><span class="line">265</span><br><span class="line">266</span><br><span class="line">267</span><br><span class="line">268</span><br><span class="line">269</span><br><span class="line">270</span><br><span class="line">271</span><br><span class="line">272</span><br><span class="line">273</span><br><span class="line">274</span><br><span class="line">275</span><br><span class="line">276</span><br><span class="line">277</span><br><span class="line">278</span><br><span class="line">279</span><br><span class="line">280</span><br><span class="line">281</span><br><span class="line">282</span><br><span class="line">283</span><br><span class="line">284</span><br><span class="line">285</span><br><span class="line">286</span><br><span class="line">287</span><br><span class="line">288</span><br><span class="line">289</span><br><span class="line">290</span><br><span class="line">291</span><br><span class="line">292</span><br><span class="line">293</span><br><span class="line">294</span><br><span class="line">295</span><br><span class="line">296</span><br><span class="line">297</span><br><span class="line">298</span><br><span class="line">299</span><br><span class="line">300</span><br><span class="line">301</span><br><span class="line">302</span><br><span class="line">303</span><br><span class="line">304</span><br><span class="line">305</span><br><span class="line">306</span><br><span class="line">307</span><br><span class="line">308</span><br><span class="line">309</span><br><span class="line">310</span><br><span class="line">311</span><br><span class="line">312</span><br><span class="line">313</span><br><span class="line">314</span><br><span class="line">315</span><br><span class="line">316</span><br><span class="line">317</span><br><span class="line">318</span><br><span class="line">319</span><br><span class="line">320</span><br><span class="line">321</span><br><span class="line">322</span><br><span class="line">323</span><br><span class="line">324</span><br><span class="line">325</span><br><span class="line">326</span><br><span class="line">327</span><br><span class="line">328</span><br><span class="line">329</span><br><span class="line">330</span><br><span class="line">331</span><br><span class="line">332</span><br><span class="line">333</span><br><span class="line">334</span><br><span class="line">335</span><br><span class="line">336</span><br><span class="line">337</span><br><span class="line">338</span><br><span class="line">339</span><br><span class="line">340</span><br><span class="line">341</span><br><span class="line">342</span><br><span class="line">343</span><br><span class="line">344</span><br><span class="line">345</span><br><span class="line">346</span><br><span class="line">347</span><br><span class="line">348</span><br><span class="line">349</span><br><span class="line">350</span><br><span class="line">351</span><br><span class="line">352</span><br><span class="line">353</span><br><span class="line">354</span><br><span class="line">355</span><br><span class="line">356</span><br><span class="line">357</span><br><span class="line">358</span><br><span class="line">359</span><br><span class="line">360</span><br><span class="line">361</span><br><span class="line">362</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> flask <span class="keyword">import</span> Flask, render_template_string, request, redirect, url_for, session, flash</span><br><span class="line"><span class="keyword">import</span> sqlite3</span><br><span class="line"><span class="keyword">import</span> os</span><br><span class="line"><span class="keyword">import</span> re</span><br><span class="line"><span class="keyword">import</span> hashlib</span><br><span class="line"><span class="keyword">import</span> html <span class="keyword">as</span> html_module</span><br><span class="line"></span><br><span class="line">app = Flask(__name__)</span><br><span class="line">app.secret_key = <span class="string">&#x27;notegenie_s3cr3t_k3y_f0r_s3ss10n&#x27;</span></span><br><span class="line"></span><br><span class="line">DB_PATH = <span class="string">&#x27;/tmp/notegenie.db&#x27;</span></span><br><span class="line"></span><br><span class="line">BLACKLIST = [<span class="string">&#x27;config&#x27;</span>, <span class="string">&#x27;os&#x27;</span>, <span class="string">&#x27;import&#x27;</span>, <span class="string">&#x27;system&#x27;</span>, <span class="string">&#x27;eval&#x27;</span>, <span class="string">&#x27;exec&#x27;</span>, <span class="string">&#x27;popen&#x27;</span>,</span><br><span class="line">             <span class="string">&#x27;subprocess&#x27;</span>, <span class="string">&#x27;builtins&#x27;</span>, <span class="string">&#x27;getattr&#x27;</span>, <span class="string">&#x27;setattr&#x27;</span>, <span class="string">&#x27;delattr&#x27;</span>,</span><br><span class="line">             <span class="string">&#x27;globals&#x27;</span>, <span class="string">&#x27;locals&#x27;</span>, <span class="string">&#x27;breakpoint&#x27;</span>, <span class="string">&#x27;compile&#x27;</span>, <span class="string">&#x27;open&#x27;</span>,</span><br><span class="line">             <span class="string">&#x27;lipsum&#x27;</span>, <span class="string">&#x27;cycler&#x27;</span>, <span class="string">&#x27;joiner&#x27;</span>, <span class="string">&#x27;namespace&#x27;</span>]</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">init_db</span>():</span><br><span class="line">    conn = sqlite3.connect(DB_PATH)</span><br><span class="line">    c = conn.cursor()</span><br><span class="line">    c.execute(<span class="string">&#x27;&#x27;&#x27;CREATE TABLE IF NOT EXISTS users (</span></span><br><span class="line"><span class="string">        id INTEGER PRIMARY KEY AUTOINCREMENT,</span></span><br><span class="line"><span class="string">        username TEXT UNIQUE NOT NULL,</span></span><br><span class="line"><span class="string">        password TEXT NOT NULL</span></span><br><span class="line"><span class="string">    )&#x27;&#x27;&#x27;</span>)</span><br><span class="line">    c.execute(<span class="string">&#x27;&#x27;&#x27;CREATE TABLE IF NOT EXISTS notes (</span></span><br><span class="line"><span class="string">        id INTEGER PRIMARY KEY AUTOINCREMENT,</span></span><br><span class="line"><span class="string">        user_id INTEGER NOT NULL,</span></span><br><span class="line"><span class="string">        title TEXT NOT NULL,</span></span><br><span class="line"><span class="string">        content TEXT NOT NULL,</span></span><br><span class="line"><span class="string">        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP</span></span><br><span class="line"><span class="string">    )&#x27;&#x27;&#x27;</span>)</span><br><span class="line">    conn.commit()</span><br><span class="line">    conn.close()</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">get_db</span>():</span><br><span class="line">    conn = sqlite3.connect(DB_PATH)</span><br><span class="line">    conn.row_factory = sqlite3.Row</span><br><span class="line">    <span class="keyword">return</span> conn</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">hash_password</span>(<span class="params">password</span>):</span><br><span class="line">    <span class="keyword">return</span> hashlib.sha256(password.encode()).hexdigest()</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">check_blacklist</span>(<span class="params">content</span>):</span><br><span class="line">    content_lower = content.lower()</span><br><span class="line">    <span class="keyword">for</span> word <span class="keyword">in</span> BLACKLIST:</span><br><span class="line">        <span class="keyword">if</span> word.lower() <span class="keyword">in</span> content_lower:</span><br><span class="line">            <span class="keyword">return</span> <span class="literal">False</span></span><br><span class="line">    <span class="keyword">return</span> <span class="literal">True</span></span><br><span class="line"></span><br><span class="line">BASE_HTML = <span class="string">&#x27;&#x27;&#x27;</span></span><br><span class="line"><span class="string">&lt;!DOCTYPE html&gt;</span></span><br><span class="line"><span class="string">&lt;html lang=&quot;zh-CN&quot;&gt;</span></span><br><span class="line"><span class="string">&lt;head&gt;</span></span><br><span class="line"><span class="string">    &lt;meta charset=&quot;UTF-8&quot;&gt;</span></span><br><span class="line"><span class="string">    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</span></span><br><span class="line"><span class="string">    &lt;title&gt;NoteGenie - 智能便签&lt;/title&gt;</span></span><br><span class="line"><span class="string">    &lt;style&gt;</span></span><br><span class="line"><span class="string">        * &#123; margin: 0; padding: 0; box-sizing: border-box; &#125;</span></span><br><span class="line"><span class="string">        body &#123; font-family: &#x27;Segoe UI&#x27;, Tahoma, Geneva, Verdana, sans-serif; background: #f5f5f5; color: #333; &#125;</span></span><br><span class="line"><span class="string">        .navbar &#123; background: #4a90d9; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; &#125;</span></span><br><span class="line"><span class="string">        .navbar h1 &#123; font-size: 1.5em; &#125;</span></span><br><span class="line"><span class="string">        .navbar a &#123; color: white; text-decoration: none; margin-left: 15px; &#125;</span></span><br><span class="line"><span class="string">        .container &#123; max-width: 900px; margin: 30px auto; padding: 0 20px; &#125;</span></span><br><span class="line"><span class="string">        .card &#123; background: white; border-radius: 8px; padding: 25px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); &#125;</span></span><br><span class="line"><span class="string">        .form-group &#123; margin-bottom: 15px; &#125;</span></span><br><span class="line"><span class="string">        .form-group label &#123; display: block; margin-bottom: 5px; font-weight: bold; &#125;</span></span><br><span class="line"><span class="string">        .form-group input, .form-group textarea &#123; width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; font-size: 14px; &#125;</span></span><br><span class="line"><span class="string">        .form-group textarea &#123; height: 150px; resize: vertical; &#125;</span></span><br><span class="line"><span class="string">        .btn &#123; display: inline-block; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 14px; text-decoration: none; &#125;</span></span><br><span class="line"><span class="string">        .btn-primary &#123; background: #4a90d9; color: white; &#125;</span></span><br><span class="line"><span class="string">        .btn-success &#123; background: #5cb85c; color: white; &#125;</span></span><br><span class="line"><span class="string">        .btn-danger &#123; background: #d9534f; color: white; &#125;</span></span><br><span class="line"><span class="string">        .flash &#123; padding: 10px 15px; border-radius: 4px; margin-bottom: 15px; &#125;</span></span><br><span class="line"><span class="string">        .flash-error &#123; background: #f2dede; color: #a94442; &#125;</span></span><br><span class="line"><span class="string">        .flash-success &#123; background: #dff0d8; color: #3c763d; &#125;</span></span><br><span class="line"><span class="string">        .note-list &#123; display: grid; gap: 15px; &#125;</span></span><br><span class="line"><span class="string">        .note-item &#123; background: #fffde7; border-left: 4px solid #ffc107; padding: 15px; border-radius: 0 8px 8px 0; &#125;</span></span><br><span class="line"><span class="string">        .note-item h3 &#123; margin-bottom: 8px; &#125;</span></span><br><span class="line"><span class="string">        .note-item small &#123; color: #888; &#125;</span></span><br><span class="line"><span class="string">        .preview-box &#123; background: #f9f9f9; border: 1px solid #e0e0e0; padding: 20px; border-radius: 8px; margin-top: 15px; &#125;</span></span><br><span class="line"><span class="string">        .tip &#123; background: #e8f4fd; border-left: 4px solid #4a90d9; padding: 10px 15px; margin-bottom: 15px; font-size: 13px; &#125;</span></span><br><span class="line"><span class="string">    &lt;/style&gt;</span></span><br><span class="line"><span class="string">&lt;/head&gt;</span></span><br><span class="line"><span class="string">&lt;body&gt;</span></span><br><span class="line"><span class="string">    &lt;div class=&quot;navbar&quot;&gt;</span></span><br><span class="line"><span class="string">        &lt;h1&gt;NoteGenie&lt;/h1&gt;</span></span><br><span class="line"><span class="string">        &lt;div&gt;</span></span><br><span class="line"><span class="string">            &#123;% if session.get(&#x27;user_id&#x27;) %&#125;</span></span><br><span class="line"><span class="string">                &lt;a href=&quot;/notes&quot;&gt;我的便签&lt;/a&gt;</span></span><br><span class="line"><span class="string">                &lt;a href=&quot;/create&quot;&gt;创建便签&lt;/a&gt;</span></span><br><span class="line"><span class="string">                &lt;a href=&quot;/logout&quot;&gt;退出&lt;/a&gt;</span></span><br><span class="line"><span class="string">            &#123;% else %&#125;</span></span><br><span class="line"><span class="string">                &lt;a href=&quot;/login&quot;&gt;登录&lt;/a&gt;</span></span><br><span class="line"><span class="string">                &lt;a href=&quot;/register&quot;&gt;注册&lt;/a&gt;</span></span><br><span class="line"><span class="string">            &#123;% endif %&#125;</span></span><br><span class="line"><span class="string">        &lt;/div&gt;</span></span><br><span class="line"><span class="string">    &lt;/div&gt;</span></span><br><span class="line"><span class="string">    &lt;div class=&quot;container&quot;&gt;</span></span><br><span class="line"><span class="string">        &#123;% with messages = get_flashed_messages(with_categories=true) %&#125;</span></span><br><span class="line"><span class="string">            &#123;% if messages %&#125;</span></span><br><span class="line"><span class="string">                &#123;% for category, message in messages %&#125;</span></span><br><span class="line"><span class="string">                    &lt;div class=&quot;flash flash-&#123;&#123; category &#125;&#125;&quot;&gt;&#123;&#123; message &#125;&#125;&lt;/div&gt;</span></span><br><span class="line"><span class="string">                &#123;% endfor %&#125;</span></span><br><span class="line"><span class="string">            &#123;% endif %&#125;</span></span><br><span class="line"><span class="string">        &#123;% endwith %&#125;</span></span><br><span class="line"><span class="string">        CONTENT_PLACEHOLDER</span></span><br><span class="line"><span class="string">    &lt;/div&gt;</span></span><br><span class="line"><span class="string">&lt;/body&gt;</span></span><br><span class="line"><span class="string">&lt;/html&gt;</span></span><br><span class="line"><span class="string">&#x27;&#x27;&#x27;</span></span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/&#x27;</span></span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">index</span>():</span><br><span class="line">    page = BASE_HTML.replace(<span class="string">&#x27;CONTENT_PLACEHOLDER&#x27;</span>, <span class="string">&#x27;&#x27;&#x27;</span></span><br><span class="line"><span class="string">        &lt;div class=&quot;card&quot;&gt;</span></span><br><span class="line"><span class="string">            &lt;h2&gt;欢迎使用 NoteGenie&lt;/h2&gt;</span></span><br><span class="line"><span class="string">            &lt;p style=&quot;margin-top:15px;&quot;&gt;NoteGenie 是一个智能便签生成平台，支持模板语法，让你的便签更具个性。&lt;/p&gt;</span></span><br><span class="line"><span class="string">            &lt;p style=&quot;margin-top:10px;&quot;&gt;你可以在便签中使用模板语法来插入动态内容，例如当前用户名等。&lt;/p&gt;</span></span><br><span class="line"><span class="string">            &lt;div style=&quot;margin-top:20px;&quot;&gt;</span></span><br><span class="line"><span class="string">                &lt;a href=&quot;/register&quot; class=&quot;btn btn-primary&quot;&gt;立即注册&lt;/a&gt;</span></span><br><span class="line"><span class="string">                &lt;a href=&quot;/login&quot; class=&quot;btn btn-success&quot; style=&quot;margin-left:10px;&quot;&gt;登录&lt;/a&gt;</span></span><br><span class="line"><span class="string">            &lt;/div&gt;</span></span><br><span class="line"><span class="string">        &lt;/div&gt;</span></span><br><span class="line"><span class="string">    &#x27;&#x27;&#x27;</span>)</span><br><span class="line">    <span class="keyword">return</span> render_template_string(page)</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/register&#x27;</span>, methods=[<span class="string">&#x27;GET&#x27;</span>, <span class="string">&#x27;POST&#x27;</span>]</span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">register</span>():</span><br><span class="line">    <span class="keyword">if</span> request.method == <span class="string">&#x27;POST&#x27;</span>:</span><br><span class="line">        username = request.form.get(<span class="string">&#x27;username&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">        password = request.form.get(<span class="string">&#x27;password&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">        <span class="keyword">if</span> <span class="keyword">not</span> username <span class="keyword">or</span> <span class="keyword">not</span> password:</span><br><span class="line">            flash(<span class="string">&#x27;用户名和密码不能为空&#x27;</span>, <span class="string">&#x27;error&#x27;</span>)</span><br><span class="line">            <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;register&#x27;</span>))</span><br><span class="line">        <span class="keyword">if</span> <span class="built_in">len</span>(username) &gt; <span class="number">32</span> <span class="keyword">or</span> <span class="built_in">len</span>(password) &gt; <span class="number">64</span>:</span><br><span class="line">            flash(<span class="string">&#x27;用户名或密码过长&#x27;</span>, <span class="string">&#x27;error&#x27;</span>)</span><br><span class="line">            <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;register&#x27;</span>))</span><br><span class="line">        <span class="keyword">try</span>:</span><br><span class="line">            conn = get_db()</span><br><span class="line">            conn.execute(<span class="string">&#x27;INSERT INTO users (username, password) VALUES (?, ?)&#x27;</span>,</span><br><span class="line">                        (username, hash_password(password)))</span><br><span class="line">            conn.commit()</span><br><span class="line">            conn.close()</span><br><span class="line">            flash(<span class="string">&#x27;注册成功，请登录&#x27;</span>, <span class="string">&#x27;success&#x27;</span>)</span><br><span class="line">            <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;login&#x27;</span>))</span><br><span class="line">        <span class="keyword">except</span> sqlite3.IntegrityError:</span><br><span class="line">            flash(<span class="string">&#x27;用户名已存在&#x27;</span>, <span class="string">&#x27;error&#x27;</span>)</span><br><span class="line">            <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;register&#x27;</span>))</span><br><span class="line">    page = BASE_HTML.replace(<span class="string">&#x27;CONTENT_PLACEHOLDER&#x27;</span>, <span class="string">&#x27;&#x27;&#x27;</span></span><br><span class="line"><span class="string">        &lt;div class=&quot;card&quot;&gt;</span></span><br><span class="line"><span class="string">            &lt;h2&gt;注册&lt;/h2&gt;</span></span><br><span class="line"><span class="string">            &lt;form method=&quot;POST&quot; style=&quot;margin-top:15px;&quot;&gt;</span></span><br><span class="line"><span class="string">                &lt;div class=&quot;form-group&quot;&gt;</span></span><br><span class="line"><span class="string">                    &lt;label&gt;用户名&lt;/label&gt;</span></span><br><span class="line"><span class="string">                    &lt;input type=&quot;text&quot; name=&quot;username&quot; required&gt;</span></span><br><span class="line"><span class="string">                &lt;/div&gt;</span></span><br><span class="line"><span class="string">                &lt;div class=&quot;form-group&quot;&gt;</span></span><br><span class="line"><span class="string">                    &lt;label&gt;密码&lt;/label&gt;</span></span><br><span class="line"><span class="string">                    &lt;input type=&quot;password&quot; name=&quot;password&quot; required&gt;</span></span><br><span class="line"><span class="string">                &lt;/div&gt;</span></span><br><span class="line"><span class="string">                &lt;button type=&quot;submit&quot; class=&quot;btn btn-primary&quot;&gt;注册&lt;/button&gt;</span></span><br><span class="line"><span class="string">            &lt;/form&gt;</span></span><br><span class="line"><span class="string">        &lt;/div&gt;</span></span><br><span class="line"><span class="string">    &#x27;&#x27;&#x27;</span>)</span><br><span class="line">    <span class="keyword">return</span> render_template_string(page)</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/login&#x27;</span>, methods=[<span class="string">&#x27;GET&#x27;</span>, <span class="string">&#x27;POST&#x27;</span>]</span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">login</span>():</span><br><span class="line">    <span class="keyword">if</span> request.method == <span class="string">&#x27;POST&#x27;</span>:</span><br><span class="line">        username = request.form.get(<span class="string">&#x27;username&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">        password = request.form.get(<span class="string">&#x27;password&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">        conn = get_db()</span><br><span class="line">        user = conn.execute(<span class="string">&#x27;SELECT * FROM users WHERE username = ? AND password = ?&#x27;</span>,</span><br><span class="line">                          (username, hash_password(password))).fetchone()</span><br><span class="line">        conn.close()</span><br><span class="line">        <span class="keyword">if</span> user:</span><br><span class="line">            session[<span class="string">&#x27;user_id&#x27;</span>] = user[<span class="string">&#x27;id&#x27;</span>]</span><br><span class="line">            session[<span class="string">&#x27;username&#x27;</span>] = user[<span class="string">&#x27;username&#x27;</span>]</span><br><span class="line">            <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;notes&#x27;</span>))</span><br><span class="line">        flash(<span class="string">&#x27;用户名或密码错误&#x27;</span>, <span class="string">&#x27;error&#x27;</span>)</span><br><span class="line">        <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;login&#x27;</span>))</span><br><span class="line">    page = BASE_HTML.replace(<span class="string">&#x27;CONTENT_PLACEHOLDER&#x27;</span>, <span class="string">&#x27;&#x27;&#x27;</span></span><br><span class="line"><span class="string">        &lt;div class=&quot;card&quot;&gt;</span></span><br><span class="line"><span class="string">            &lt;h2&gt;登录&lt;/h2&gt;</span></span><br><span class="line"><span class="string">            &lt;form method=&quot;POST&quot; style=&quot;margin-top:15px;&quot;&gt;</span></span><br><span class="line"><span class="string">                &lt;div class=&quot;form-group&quot;&gt;</span></span><br><span class="line"><span class="string">                    &lt;label&gt;用户名&lt;/label&gt;</span></span><br><span class="line"><span class="string">                    &lt;input type=&quot;text&quot; name=&quot;username&quot; required&gt;</span></span><br><span class="line"><span class="string">                &lt;/div&gt;</span></span><br><span class="line"><span class="string">                &lt;div class=&quot;form-group&quot;&gt;</span></span><br><span class="line"><span class="string">                    &lt;label&gt;密码&lt;/label&gt;</span></span><br><span class="line"><span class="string">                    &lt;input type=&quot;password&quot; name=&quot;password&quot; required&gt;</span></span><br><span class="line"><span class="string">                &lt;/div&gt;</span></span><br><span class="line"><span class="string">                &lt;button type=&quot;submit&quot; class=&quot;btn btn-primary&quot;&gt;登录&lt;/button&gt;</span></span><br><span class="line"><span class="string">            &lt;/form&gt;</span></span><br><span class="line"><span class="string">        &lt;/div&gt;</span></span><br><span class="line"><span class="string">    &#x27;&#x27;&#x27;</span>)</span><br><span class="line">    <span class="keyword">return</span> render_template_string(page)</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/logout&#x27;</span></span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">logout</span>():</span><br><span class="line">    session.clear()</span><br><span class="line">    <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;index&#x27;</span>))</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/notes&#x27;</span></span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">notes</span>():</span><br><span class="line">    <span class="keyword">if</span> <span class="string">&#x27;user_id&#x27;</span> <span class="keyword">not</span> <span class="keyword">in</span> session:</span><br><span class="line">        <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;login&#x27;</span>))</span><br><span class="line">    conn = get_db()</span><br><span class="line">    user_notes = conn.execute(<span class="string">&#x27;SELECT * FROM notes WHERE user_id = ? ORDER BY created_at DESC&#x27;</span>,</span><br><span class="line">                              (session[<span class="string">&#x27;user_id&#x27;</span>],)).fetchall()</span><br><span class="line">    conn.close()</span><br><span class="line">    notes_html = <span class="string">&#x27;&#x27;</span></span><br><span class="line">    <span class="keyword">for</span> note <span class="keyword">in</span> user_notes:</span><br><span class="line">        safe_title = html_module.escape(note[<span class="string">&quot;title&quot;</span>])</span><br><span class="line">        safe_content = html_module.escape(note[<span class="string">&quot;content&quot;</span>][:<span class="number">100</span>])</span><br><span class="line">        notes_html += <span class="string">f&#x27;&#x27;&#x27;</span></span><br><span class="line"><span class="string">            &lt;div class=&quot;note-item&quot;&gt;</span></span><br><span class="line"><span class="string">                &lt;h3&gt;<span class="subst">&#123;safe_title&#125;</span>&lt;/h3&gt;</span></span><br><span class="line"><span class="string">                &lt;p&gt;<span class="subst">&#123;safe_content&#125;</span>...&lt;/p&gt;</span></span><br><span class="line"><span class="string">                &lt;small&gt;创建时间: <span class="subst">&#123;note[<span class="string">&quot;created_at&quot;</span>]&#125;</span>&lt;/small&gt;</span></span><br><span class="line"><span class="string">                &lt;div style=&quot;margin-top:10px;&quot;&gt;</span></span><br><span class="line"><span class="string">                    &lt;a href=&quot;/preview/<span class="subst">&#123;note[<span class="string">&#x27;id&#x27;</span>]&#125;</span>&quot; class=&quot;btn btn-success&quot; style=&quot;padding:5px 15px;&quot;&gt;预览&lt;/a&gt;</span></span><br><span class="line"><span class="string">                &lt;/div&gt;</span></span><br><span class="line"><span class="string">            &lt;/div&gt;</span></span><br><span class="line"><span class="string">        &#x27;&#x27;&#x27;</span></span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> notes_html:</span><br><span class="line">        notes_html = <span class="string">&#x27;&lt;p style=&quot;color:#888;&quot;&gt;暂无便签，快去创建一个吧！&lt;/p&gt;&#x27;</span></span><br><span class="line">    nav_html = <span class="string">&#x27;&#x27;&#x27;</span></span><br><span class="line"><span class="string">        &lt;a href=&quot;/notes&quot;&gt;我的便签&lt;/a&gt;</span></span><br><span class="line"><span class="string">        &lt;a href=&quot;/create&quot;&gt;创建便签&lt;/a&gt;</span></span><br><span class="line"><span class="string">        &lt;a href=&quot;/logout&quot;&gt;退出&lt;/a&gt;</span></span><br><span class="line"><span class="string">    &#x27;&#x27;&#x27;</span></span><br><span class="line">    page = <span class="string">f&#x27;&#x27;&#x27;&lt;!DOCTYPE html&gt;</span></span><br><span class="line"><span class="string">&lt;html lang=&quot;zh-CN&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;UTF-8&quot;&gt;</span></span><br><span class="line"><span class="string">&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</span></span><br><span class="line"><span class="string">&lt;title&gt;NoteGenie - 智能便签&lt;/title&gt;</span></span><br><span class="line"><span class="string">&lt;style&gt;* &#123;&#123; margin: 0; padding: 0; box-sizing: border-box; &#125;&#125;</span></span><br><span class="line"><span class="string">body &#123;&#123; font-family: &#x27;Segoe UI&#x27;, Tahoma, Geneva, Verdana, sans-serif; background: #f5f5f5; color: #333; &#125;&#125;</span></span><br><span class="line"><span class="string">.navbar &#123;&#123; background: #4a90d9; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; &#125;&#125;</span></span><br><span class="line"><span class="string">.navbar h1 &#123;&#123; font-size: 1.5em; &#125;&#125; .navbar a &#123;&#123; color: white; text-decoration: none; margin-left: 15px; &#125;&#125;</span></span><br><span class="line"><span class="string">.container &#123;&#123; max-width: 900px; margin: 30px auto; padding: 0 20px; &#125;&#125;</span></span><br><span class="line"><span class="string">.card &#123;&#123; background: white; border-radius: 8px; padding: 25px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); &#125;&#125;</span></span><br><span class="line"><span class="string">.btn &#123;&#123; display: inline-block; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 14px; text-decoration: none; &#125;&#125;</span></span><br><span class="line"><span class="string">.btn-primary &#123;&#123; background: #4a90d9; color: white; &#125;&#125;</span></span><br><span class="line"><span class="string">.btn-success &#123;&#123; background: #5cb85c; color: white; &#125;&#125;</span></span><br><span class="line"><span class="string">.note-list &#123;&#123; display: grid; gap: 15px; &#125;&#125;</span></span><br><span class="line"><span class="string">.note-item &#123;&#123; background: #fffde7; border-left: 4px solid #ffc107; padding: 15px; border-radius: 0 8px 8px 0; &#125;&#125;</span></span><br><span class="line"><span class="string">.note-item h3 &#123;&#123; margin-bottom: 8px; &#125;&#125;</span></span><br><span class="line"><span class="string">.note-item small &#123;&#123; color: #888; &#125;&#125;</span></span><br><span class="line"><span class="string">&lt;/style&gt;&lt;/head&gt;&lt;body&gt;</span></span><br><span class="line"><span class="string">&lt;div class=&quot;navbar&quot;&gt;&lt;h1&gt;NoteGenie&lt;/h1&gt;&lt;div&gt;<span class="subst">&#123;nav_html&#125;</span>&lt;/div&gt;&lt;/div&gt;</span></span><br><span class="line"><span class="string">&lt;div class=&quot;container&quot;&gt;</span></span><br><span class="line"><span class="string">&lt;div class=&quot;card&quot;&gt;</span></span><br><span class="line"><span class="string">    &lt;h2&gt;我的便签&lt;/h2&gt;</span></span><br><span class="line"><span class="string">    &lt;a href=&quot;/create&quot; class=&quot;btn btn-primary&quot; style=&quot;margin-top:10px; display:inline-block;&quot;&gt;创建新便签&lt;/a&gt;</span></span><br><span class="line"><span class="string">    &lt;div class=&quot;note-list&quot; style=&quot;margin-top:20px;&quot;&gt;</span></span><br><span class="line"><span class="string">        <span class="subst">&#123;notes_html&#125;</span></span></span><br><span class="line"><span class="string">    &lt;/div&gt;</span></span><br><span class="line"><span class="string">&lt;/div&gt;</span></span><br><span class="line"><span class="string">&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;&#x27;&#x27;&#x27;</span></span><br><span class="line">    <span class="keyword">return</span> page</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/create&#x27;</span>, methods=[<span class="string">&#x27;GET&#x27;</span>, <span class="string">&#x27;POST&#x27;</span>]</span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">create</span>():</span><br><span class="line">    <span class="keyword">if</span> <span class="string">&#x27;user_id&#x27;</span> <span class="keyword">not</span> <span class="keyword">in</span> session:</span><br><span class="line">        <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;login&#x27;</span>))</span><br><span class="line">    <span class="keyword">if</span> request.method == <span class="string">&#x27;POST&#x27;</span>:</span><br><span class="line">        title = request.form.get(<span class="string">&#x27;title&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">        content = request.form.get(<span class="string">&#x27;content&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">        <span class="keyword">if</span> <span class="keyword">not</span> title <span class="keyword">or</span> <span class="keyword">not</span> content:</span><br><span class="line">            flash(<span class="string">&#x27;标题和内容不能为空&#x27;</span>, <span class="string">&#x27;error&#x27;</span>)</span><br><span class="line">            <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;create&#x27;</span>))</span><br><span class="line">        <span class="keyword">if</span> <span class="built_in">len</span>(title) &gt; <span class="number">100</span>:</span><br><span class="line">            flash(<span class="string">&#x27;标题过长&#x27;</span>, <span class="string">&#x27;error&#x27;</span>)</span><br><span class="line">            <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;create&#x27;</span>))</span><br><span class="line">        conn = get_db()</span><br><span class="line">        cursor = conn.execute(<span class="string">&#x27;INSERT INTO notes (user_id, title, content) VALUES (?, ?, ?)&#x27;</span>,</span><br><span class="line">                    (session[<span class="string">&#x27;user_id&#x27;</span>], title, content))</span><br><span class="line">        note_id = cursor.lastrowid</span><br><span class="line">        conn.commit()</span><br><span class="line">        conn.close()</span><br><span class="line">        flash(<span class="string">&#x27;便签创建成功&#x27;</span>, <span class="string">&#x27;success&#x27;</span>)</span><br><span class="line">        <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;preview&#x27;</span>, note_id=note_id))</span><br><span class="line">    page = BASE_HTML.replace(<span class="string">&#x27;CONTENT_PLACEHOLDER&#x27;</span>, <span class="string">&#x27;&#x27;&#x27;</span></span><br><span class="line"><span class="string">        &lt;div class=&quot;card&quot;&gt;</span></span><br><span class="line"><span class="string">            &lt;h2&gt;创建便签&lt;/h2&gt;</span></span><br><span class="line"><span class="string">            &lt;div class=&quot;tip&quot;&gt;</span></span><br><span class="line"><span class="string">                提示：你可以在内容中使用模板语法，例如 &lt;code&gt;&#123;&#123; username &#125;&#125;&lt;/code&gt; 来插入你的用户名。预览时会自动渲染模板。</span></span><br><span class="line"><span class="string">            &lt;/div&gt;</span></span><br><span class="line"><span class="string">            &lt;form method=&quot;POST&quot; style=&quot;margin-top:15px;&quot;&gt;</span></span><br><span class="line"><span class="string">                &lt;div class=&quot;form-group&quot;&gt;</span></span><br><span class="line"><span class="string">                    &lt;label&gt;标题&lt;/label&gt;</span></span><br><span class="line"><span class="string">                    &lt;input type=&quot;text&quot; name=&quot;title&quot; required placeholder=&quot;输入便签标题&quot;&gt;</span></span><br><span class="line"><span class="string">                &lt;/div&gt;</span></span><br><span class="line"><span class="string">                &lt;div class=&quot;form-group&quot;&gt;</span></span><br><span class="line"><span class="string">                    &lt;label&gt;内容&lt;/label&gt;</span></span><br><span class="line"><span class="string">                    &lt;textarea name=&quot;content&quot; required placeholder=&quot;输入便签内容，支持模板语法&quot;&gt;&lt;/textarea&gt;</span></span><br><span class="line"><span class="string">                &lt;/div&gt;</span></span><br><span class="line"><span class="string">                &lt;button type=&quot;submit&quot; class=&quot;btn btn-primary&quot;&gt;创建并预览&lt;/button&gt;</span></span><br><span class="line"><span class="string">            &lt;/form&gt;</span></span><br><span class="line"><span class="string">        &lt;/div&gt;</span></span><br><span class="line"><span class="string">    &#x27;&#x27;&#x27;</span>)</span><br><span class="line">    <span class="keyword">return</span> render_template_string(page)</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/preview/&lt;int:note_id&gt;&#x27;</span></span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">preview</span>(<span class="params">note_id</span>):</span><br><span class="line">    <span class="keyword">if</span> <span class="string">&#x27;user_id&#x27;</span> <span class="keyword">not</span> <span class="keyword">in</span> session:</span><br><span class="line">        <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;login&#x27;</span>))</span><br><span class="line">    conn = get_db()</span><br><span class="line">    note = conn.execute(<span class="string">&#x27;SELECT * FROM notes WHERE id = ? AND user_id = ?&#x27;</span>,</span><br><span class="line">                       (note_id, session[<span class="string">&#x27;user_id&#x27;</span>])).fetchone()</span><br><span class="line">    conn.close()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> note:</span><br><span class="line">        flash(<span class="string">&#x27;便签不存在&#x27;</span>, <span class="string">&#x27;error&#x27;</span>)</span><br><span class="line">        <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;notes&#x27;</span>))</span><br><span class="line"></span><br><span class="line">    content = note[<span class="string">&#x27;content&#x27;</span>]</span><br><span class="line"></span><br><span class="line">    <span class="comment"># Security check</span></span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> check_blacklist(content):</span><br><span class="line">        rendered = <span class="string">&#x27;&lt;span style=&quot;color:red;&quot;&gt;检测到非法内容，渲染已被阻止。&lt;/span&gt;&#x27;</span></span><br><span class="line">    <span class="keyword">else</span>:</span><br><span class="line">        <span class="keyword">try</span>:</span><br><span class="line">            tpl = <span class="string">&#x27;&#123;% autoescape false %&#125;&#x27;</span> + content + <span class="string">&#x27;&#123;% endautoescape %&#125;&#x27;</span></span><br><span class="line">            rendered = render_template_string(tpl, username=session.get(<span class="string">&#x27;username&#x27;</span>, <span class="string">&#x27;&#x27;</span>))</span><br><span class="line">        <span class="keyword">except</span> Exception <span class="keyword">as</span> e:</span><br><span class="line">            rendered = <span class="string">f&#x27;&lt;span style=&quot;color:red;&quot;&gt;渲染错误: 模板语法不正确&lt;/span&gt;&#x27;</span></span><br><span class="line"></span><br><span class="line">    <span class="comment"># Build page with rendered content (no double render_template_string_string)</span></span><br><span class="line">    nav_html = <span class="string">&#x27;&#x27;&#x27;</span></span><br><span class="line"><span class="string">        &lt;a href=&quot;/notes&quot;&gt;我的便签&lt;/a&gt;</span></span><br><span class="line"><span class="string">        &lt;a href=&quot;/create&quot;&gt;创建便签&lt;/a&gt;</span></span><br><span class="line"><span class="string">        &lt;a href=&quot;/logout&quot;&gt;退出&lt;/a&gt;</span></span><br><span class="line"><span class="string">    &#x27;&#x27;&#x27;</span></span><br><span class="line">    page = <span class="string">f&#x27;&#x27;&#x27;&lt;!DOCTYPE html&gt;</span></span><br><span class="line"><span class="string">&lt;html lang=&quot;zh-CN&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;UTF-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</span></span><br><span class="line"><span class="string">&lt;title&gt;NoteGenie - 智能便签&lt;/title&gt;</span></span><br><span class="line"><span class="string">&lt;style&gt;* &#123;&#123; margin: 0; padding: 0; box-sizing: border-box; &#125;&#125;</span></span><br><span class="line"><span class="string">body &#123;&#123; font-family: &#x27;Segoe UI&#x27;, Tahoma, Geneva, Verdana, sans-serif; background: #f5f5f5; color: #333; &#125;&#125;</span></span><br><span class="line"><span class="string">.navbar &#123;&#123; background: #4a90d9; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; &#125;&#125;</span></span><br><span class="line"><span class="string">.navbar h1 &#123;&#123; font-size: 1.5em; &#125;&#125; .navbar a &#123;&#123; color: white; text-decoration: none; margin-left: 15px; &#125;&#125;</span></span><br><span class="line"><span class="string">.container &#123;&#123; max-width: 900px; margin: 30px auto; padding: 0 20px; &#125;&#125;</span></span><br><span class="line"><span class="string">.card &#123;&#123; background: white; border-radius: 8px; padding: 25px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); &#125;&#125;</span></span><br><span class="line"><span class="string">.btn &#123;&#123; display: inline-block; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 14px; text-decoration: none; &#125;&#125;</span></span><br><span class="line"><span class="string">.btn-primary &#123;&#123; background: #4a90d9; color: white; &#125;&#125;</span></span><br><span class="line"><span class="string">.preview-box &#123;&#123; background: #f9f9f9; border: 1px solid #e0e0e0; padding: 20px; border-radius: 8px; margin-top: 15px; &#125;&#125;</span></span><br><span class="line"><span class="string">&lt;/style&gt;&lt;/head&gt;&lt;body&gt;</span></span><br><span class="line"><span class="string">&lt;div class=&quot;navbar&quot;&gt;&lt;h1&gt;NoteGenie&lt;/h1&gt;&lt;div&gt;<span class="subst">&#123;nav_html&#125;</span>&lt;/div&gt;&lt;/div&gt;</span></span><br><span class="line"><span class="string">&lt;div class=&quot;container&quot;&gt;</span></span><br><span class="line"><span class="string">&lt;div class=&quot;card&quot;&gt;&lt;h2&gt;<span class="subst">&#123;note[<span class="string">&quot;title&quot;</span>]&#125;</span>&lt;/h2&gt;</span></span><br><span class="line"><span class="string">&lt;div class=&quot;preview-box&quot;&gt;&lt;h3&gt;预览结果&lt;/h3&gt;&lt;div style=&quot;margin-top:10px;&quot;&gt;<span class="subst">&#123;rendered&#125;</span>&lt;/div&gt;&lt;/div&gt;</span></span><br><span class="line"><span class="string">&lt;div style=&quot;margin-top:15px;&quot;&gt;&lt;a href=&quot;/notes&quot; class=&quot;btn btn-primary&quot;&gt;返回列表&lt;/a&gt;&lt;/div&gt;</span></span><br><span class="line"><span class="string">&lt;/div&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;&#x27;&#x27;&#x27;</span></span><br><span class="line">    <span class="keyword">return</span> page</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">init_db()</span><br><span class="line"></span><br><span class="line"><span class="keyword">if</span> __name__ == <span class="string">&#x27;__main__&#x27;</span>:</span><br><span class="line">    app.run(host=<span class="string">&#x27;0.0.0.0&#x27;</span>, port=<span class="number">8000</span>, debug=<span class="literal">False</span>)</span><br></pre></td></tr></table></figure></div>
+
+<p>这道题本身是没给源码的，是黑盒环境</p>
+<h3 id="攻击"><a href="#攻击" class="headerlink" title="攻击"></a>攻击</h3><p>大致思路如下：随便注册一个账号并登录，在 <code>/create</code> 创建文档接口的name参数存在SSTI，但是有黑名单需要绕过关键字，没过滤<code>+</code>号可进行拼接绕过，RCE后拿到源码进行修复</p>
+<p>本地搭了一个简单的复现环境</p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261229133037958.png"
+                      alt="image-20261229133037958"
+                ></p>
+<p>最终payload：<code>&#123;&#123;url_for['__glob'+'als__']['__buil'+'tins__']['__imp'+'ort__']('o'+'s')['po'+'pen']('whoami').read()&#125;&#125;</code></p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261229133944894.png"
+                      alt="image-20261229133944894"
+                ></p>
+<h3 id="修复"><a href="#修复" class="headerlink" title="修复"></a>修复</h3><p>可以在黑名单里加入<code>&#123;、&#125;、%、+</code>等字符</p>
+<p>我是直接将<code>render_template_string</code>函数改为<code>render_template</code>的写法如<code>render_template(&#39;preview.html&#39;, content=user_content)</code>也能修复</p>
+<h2 id="AWDP4-TaskBridge"><a href="#AWDP4-TaskBridge" class="headerlink" title="AWDP4-TaskBridge"></a>AWDP4-TaskBridge</h2><p>源码</p>
+<div class="highlight-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br><span class="line">78</span><br><span class="line">79</span><br><span class="line">80</span><br><span class="line">81</span><br><span class="line">82</span><br><span class="line">83</span><br><span class="line">84</span><br><span class="line">85</span><br><span class="line">86</span><br><span class="line">87</span><br><span class="line">88</span><br><span class="line">89</span><br><span class="line">90</span><br><span class="line">91</span><br><span class="line">92</span><br><span class="line">93</span><br><span class="line">94</span><br><span class="line">95</span><br><span class="line">96</span><br><span class="line">97</span><br><span class="line">98</span><br><span class="line">99</span><br><span class="line">100</span><br><span class="line">101</span><br><span class="line">102</span><br><span class="line">103</span><br><span class="line">104</span><br><span class="line">105</span><br><span class="line">106</span><br><span class="line">107</span><br><span class="line">108</span><br><span class="line">109</span><br><span class="line">110</span><br><span class="line">111</span><br><span class="line">112</span><br><span class="line">113</span><br><span class="line">114</span><br><span class="line">115</span><br><span class="line">116</span><br><span class="line">117</span><br><span class="line">118</span><br><span class="line">119</span><br><span class="line">120</span><br><span class="line">121</span><br><span class="line">122</span><br><span class="line">123</span><br><span class="line">124</span><br><span class="line">125</span><br><span class="line">126</span><br><span class="line">127</span><br><span class="line">128</span><br><span class="line">129</span><br><span class="line">130</span><br><span class="line">131</span><br><span class="line">132</span><br><span class="line">133</span><br><span class="line">134</span><br><span class="line">135</span><br><span class="line">136</span><br><span class="line">137</span><br><span class="line">138</span><br><span class="line">139</span><br><span class="line">140</span><br><span class="line">141</span><br><span class="line">142</span><br><span class="line">143</span><br><span class="line">144</span><br><span class="line">145</span><br><span class="line">146</span><br><span class="line">147</span><br><span class="line">148</span><br><span class="line">149</span><br><span class="line">150</span><br><span class="line">151</span><br><span class="line">152</span><br><span class="line">153</span><br><span class="line">154</span><br><span class="line">155</span><br><span class="line">156</span><br><span class="line">157</span><br><span class="line">158</span><br><span class="line">159</span><br><span class="line">160</span><br><span class="line">161</span><br><span class="line">162</span><br><span class="line">163</span><br><span class="line">164</span><br><span class="line">165</span><br><span class="line">166</span><br><span class="line">167</span><br><span class="line">168</span><br><span class="line">169</span><br><span class="line">170</span><br><span class="line">171</span><br><span class="line">172</span><br><span class="line">173</span><br><span class="line">174</span><br><span class="line">175</span><br><span class="line">176</span><br><span class="line">177</span><br><span class="line">178</span><br><span class="line">179</span><br><span class="line">180</span><br><span class="line">181</span><br><span class="line">182</span><br><span class="line">183</span><br><span class="line">184</span><br><span class="line">185</span><br><span class="line">186</span><br><span class="line">187</span><br><span class="line">188</span><br><span class="line">189</span><br><span class="line">190</span><br><span class="line">191</span><br><span class="line">192</span><br><span class="line">193</span><br><span class="line">194</span><br><span class="line">195</span><br><span class="line">196</span><br><span class="line">197</span><br><span class="line">198</span><br><span class="line">199</span><br><span class="line">200</span><br><span class="line">201</span><br><span class="line">202</span><br><span class="line">203</span><br><span class="line">204</span><br><span class="line">205</span><br><span class="line">206</span><br><span class="line">207</span><br><span class="line">208</span><br><span class="line">209</span><br><span class="line">210</span><br><span class="line">211</span><br><span class="line">212</span><br><span class="line">213</span><br><span class="line">214</span><br><span class="line">215</span><br><span class="line">216</span><br><span class="line">217</span><br><span class="line">218</span><br><span class="line">219</span><br><span class="line">220</span><br><span class="line">221</span><br><span class="line">222</span><br><span class="line">223</span><br><span class="line">224</span><br><span class="line">225</span><br><span class="line">226</span><br><span class="line">227</span><br><span class="line">228</span><br><span class="line">229</span><br><span class="line">230</span><br><span class="line">231</span><br><span class="line">232</span><br><span class="line">233</span><br><span class="line">234</span><br><span class="line">235</span><br><span class="line">236</span><br><span class="line">237</span><br><span class="line">238</span><br><span class="line">239</span><br><span class="line">240</span><br><span class="line">241</span><br><span class="line">242</span><br><span class="line">243</span><br><span class="line">244</span><br><span class="line">245</span><br><span class="line">246</span><br><span class="line">247</span><br><span class="line">248</span><br><span class="line">249</span><br><span class="line">250</span><br><span class="line">251</span><br><span class="line">252</span><br><span class="line">253</span><br><span class="line">254</span><br><span class="line">255</span><br><span class="line">256</span><br><span class="line">257</span><br><span class="line">258</span><br><span class="line">259</span><br><span class="line">260</span><br><span class="line">261</span><br><span class="line">262</span><br><span class="line">263</span><br><span class="line">264</span><br><span class="line">265</span><br><span class="line">266</span><br><span class="line">267</span><br><span class="line">268</span><br><span class="line">269</span><br><span class="line">270</span><br><span class="line">271</span><br><span class="line">272</span><br><span class="line">273</span><br><span class="line">274</span><br><span class="line">275</span><br><span class="line">276</span><br><span class="line">277</span><br><span class="line">278</span><br><span class="line">279</span><br><span class="line">280</span><br><span class="line">281</span><br><span class="line">282</span><br><span class="line">283</span><br><span class="line">284</span><br><span class="line">285</span><br><span class="line">286</span><br><span class="line">287</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">#!/usr/bin/env python3</span></span><br><span class="line"><span class="comment"># -*- coding: utf-8 -*-</span></span><br><span class="line"><span class="keyword">from</span> flask <span class="keyword">import</span> Flask, request, jsonify, render_template, render_template_string, redirect, url_for, make_response</span><br><span class="line"><span class="keyword">import</span> sqlite3</span><br><span class="line"><span class="keyword">import</span> hashlib</span><br><span class="line"><span class="keyword">import</span> jwt</span><br><span class="line"><span class="keyword">import</span> os</span><br><span class="line"><span class="keyword">import</span> re</span><br><span class="line"><span class="keyword">import</span> time</span><br><span class="line"><span class="keyword">import</span> uuid</span><br><span class="line"></span><br><span class="line">app = Flask(__name__)</span><br><span class="line"></span><br><span class="line">JWT_SECRET = os.urandom(<span class="number">24</span>).<span class="built_in">hex</span>()</span><br><span class="line">DATABASE = <span class="string">&#x27;/app/taskbridge.db&#x27;</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">get_db</span>():</span><br><span class="line">    conn = sqlite3.connect(DATABASE)</span><br><span class="line">    conn.row_factory = sqlite3.Row</span><br><span class="line">    <span class="keyword">return</span> conn</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">init_db</span>():</span><br><span class="line">    conn = get_db()</span><br><span class="line">    c = conn.cursor()</span><br><span class="line">    c.execute(<span class="string">&#x27;&#x27;&#x27;CREATE TABLE IF NOT EXISTS users (</span></span><br><span class="line"><span class="string">        id INTEGER PRIMARY KEY AUTOINCREMENT,</span></span><br><span class="line"><span class="string">        username TEXT UNIQUE NOT NULL,</span></span><br><span class="line"><span class="string">        password TEXT NOT NULL,</span></span><br><span class="line"><span class="string">        role TEXT DEFAULT &#x27;user&#x27;,</span></span><br><span class="line"><span class="string">        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP</span></span><br><span class="line"><span class="string">    )&#x27;&#x27;&#x27;</span>)</span><br><span class="line">    c.execute(<span class="string">&#x27;&#x27;&#x27;CREATE TABLE IF NOT EXISTS tasks (</span></span><br><span class="line"><span class="string">        id INTEGER PRIMARY KEY AUTOINCREMENT,</span></span><br><span class="line"><span class="string">        title TEXT NOT NULL,</span></span><br><span class="line"><span class="string">        description TEXT,</span></span><br><span class="line"><span class="string">        status TEXT DEFAULT &#x27;pending&#x27;,</span></span><br><span class="line"><span class="string">        priority TEXT DEFAULT &#x27;medium&#x27;,</span></span><br><span class="line"><span class="string">        assigned_to TEXT,</span></span><br><span class="line"><span class="string">        created_by TEXT NOT NULL,</span></span><br><span class="line"><span class="string">        team TEXT,</span></span><br><span class="line"><span class="string">        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP</span></span><br><span class="line"><span class="string">    )&#x27;&#x27;&#x27;</span>)</span><br><span class="line">    c.execute(<span class="string">&#x27;&#x27;&#x27;CREATE TABLE IF NOT EXISTS notifications (</span></span><br><span class="line"><span class="string">        id INTEGER PRIMARY KEY AUTOINCREMENT,</span></span><br><span class="line"><span class="string">        template TEXT NOT NULL,</span></span><br><span class="line"><span class="string">        created_by TEXT NOT NULL,</span></span><br><span class="line"><span class="string">        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP</span></span><br><span class="line"><span class="string">    )&#x27;&#x27;&#x27;</span>)</span><br><span class="line">    c.execute(<span class="string">&#x27;&#x27;&#x27;CREATE TABLE IF NOT EXISTS app_config (</span></span><br><span class="line"><span class="string">        key TEXT PRIMARY KEY,</span></span><br><span class="line"><span class="string">        value TEXT NOT NULL</span></span><br><span class="line"><span class="string">    )&#x27;&#x27;&#x27;</span>)</span><br><span class="line">    c.execute(<span class="string">&#x27;&#x27;&#x27;CREATE TABLE IF NOT EXISTS api_keys (</span></span><br><span class="line"><span class="string">        id INTEGER PRIMARY KEY AUTOINCREMENT,</span></span><br><span class="line"><span class="string">        key_name TEXT NOT NULL,</span></span><br><span class="line"><span class="string">        key_value TEXT NOT NULL,</span></span><br><span class="line"><span class="string">        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP</span></span><br><span class="line"><span class="string">    )&#x27;&#x27;&#x27;</span>)</span><br><span class="line">    c.execute(<span class="string">&#x27;&#x27;&#x27;CREATE TABLE IF NOT EXISTS sessions (</span></span><br><span class="line"><span class="string">        id INTEGER PRIMARY KEY AUTOINCREMENT,</span></span><br><span class="line"><span class="string">        session_id TEXT NOT NULL,</span></span><br><span class="line"><span class="string">        user_id INTEGER,</span></span><br><span class="line"><span class="string">        expires_at TIMESTAMP</span></span><br><span class="line"><span class="string">    )&#x27;&#x27;&#x27;</span>)</span><br><span class="line">    admin_pass = hashlib.md5(os.urandom(<span class="number">16</span>).<span class="built_in">hex</span>().encode()).hexdigest()</span><br><span class="line">    <span class="keyword">try</span>:</span><br><span class="line">        c.execute(<span class="string">&quot;INSERT INTO users (username, password, role) VALUES (?, ?, ?)&quot;</span>,</span><br><span class="line">                  (<span class="string">&#x27;admin&#x27;</span>, admin_pass, <span class="string">&#x27;admin&#x27;</span>))</span><br><span class="line">    <span class="keyword">except</span> sqlite3.IntegrityError:</span><br><span class="line">        <span class="keyword">pass</span></span><br><span class="line">    <span class="keyword">try</span>:</span><br><span class="line">        c.execute(<span class="string">&quot;INSERT INTO app_config (key, value) VALUES (?, ?)&quot;</span>,</span><br><span class="line">                  (<span class="string">&#x27;jwt_secret&#x27;</span>, JWT_SECRET))</span><br><span class="line">    <span class="keyword">except</span> sqlite3.IntegrityError:</span><br><span class="line">        <span class="keyword">pass</span></span><br><span class="line">    <span class="keyword">try</span>:</span><br><span class="line">        c.execute(<span class="string">&quot;INSERT INTO api_keys (key_name, key_value) VALUES (?, ?)&quot;</span>,</span><br><span class="line">                  (<span class="string">&#x27;default_api&#x27;</span>, hashlib.md5(os.urandom(<span class="number">8</span>)).hexdigest()))</span><br><span class="line">    <span class="keyword">except</span> sqlite3.IntegrityError:</span><br><span class="line">        <span class="keyword">pass</span></span><br><span class="line">    <span class="keyword">try</span>:</span><br><span class="line">        c.execute(<span class="string">&quot;INSERT INTO api_keys (key_name, key_value) VALUES (?, ?)&quot;</span>,</span><br><span class="line">                  (<span class="string">&#x27;webhook_secret&#x27;</span>, hashlib.md5(os.urandom(<span class="number">8</span>)).hexdigest()))</span><br><span class="line">    <span class="keyword">except</span> sqlite3.IntegrityError:</span><br><span class="line">        <span class="keyword">pass</span></span><br><span class="line">    conn.commit()</span><br><span class="line">    conn.close()</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">hash_password</span>(<span class="params">password</span>):</span><br><span class="line">    <span class="keyword">return</span> hashlib.md5(password.encode()).hexdigest()</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">create_token</span>(<span class="params">username, role</span>):</span><br><span class="line">    payload = &#123;</span><br><span class="line">        <span class="string">&#x27;username&#x27;</span>: username,</span><br><span class="line">        <span class="string">&#x27;role&#x27;</span>: role,</span><br><span class="line">        <span class="string">&#x27;exp&#x27;</span>: time.time() + <span class="number">86400</span></span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">return</span> jwt.encode(payload, JWT_SECRET, algorithm=<span class="string">&#x27;HS256&#x27;</span>)</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">verify_token</span>(<span class="params">token</span>):</span><br><span class="line">    <span class="keyword">try</span>:</span><br><span class="line">        payload = jwt.decode(token, JWT_SECRET, algorithms=[<span class="string">&#x27;HS256&#x27;</span>])</span><br><span class="line">        <span class="keyword">return</span> payload</span><br><span class="line">    <span class="keyword">except</span> Exception:</span><br><span class="line">        <span class="keyword">return</span> <span class="literal">None</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">get_current_user</span>():</span><br><span class="line">    token = request.cookies.get(<span class="string">&#x27;token&#x27;</span>)</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> token:</span><br><span class="line">        <span class="keyword">return</span> <span class="literal">None</span></span><br><span class="line">    <span class="keyword">return</span> verify_token(token)</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">sql_filter</span>(<span class="params">keyword</span>):</span><br><span class="line">    blacklist = [<span class="string">&#x27;union&#x27;</span>, <span class="string">&#x27;select&#x27;</span>, <span class="string">&#x27;from&#x27;</span>, <span class="string">&#x27;where&#x27;</span>, <span class="string">&#x27;insert&#x27;</span>, <span class="string">&#x27;update&#x27;</span>, <span class="string">&#x27;delete&#x27;</span>, <span class="string">&#x27;drop&#x27;</span>]</span><br><span class="line">    result = keyword</span><br><span class="line">    <span class="keyword">for</span> word <span class="keyword">in</span> blacklist:</span><br><span class="line">        result = re.sub(word, <span class="string">&#x27;&#x27;</span>, result, flags=re.IGNORECASE, count=<span class="number">1</span>)</span><br><span class="line">    <span class="keyword">return</span> result</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">ssti_filter</span>(<span class="params">template_str</span>):</span><br><span class="line">    blacklist = [</span><br><span class="line">        <span class="string">&#x27;__class__&#x27;</span>, <span class="string">&#x27;__import__&#x27;</span>, <span class="string">&#x27;__subclasses__&#x27;</span>, <span class="string">&#x27;__globals__&#x27;</span>, <span class="string">&#x27;__builtins__&#x27;</span>,</span><br><span class="line">        <span class="string">&#x27;__getattr__&#x27;</span>, <span class="string">&#x27;__setattr__&#x27;</span>, <span class="string">&#x27;__delattr__&#x27;</span>, <span class="string">&#x27;__getitem__&#x27;</span>,</span><br><span class="line">        <span class="string">&#x27;os&#x27;</span>, <span class="string">&#x27;system&#x27;</span>, <span class="string">&#x27;popen&#x27;</span>, <span class="string">&#x27;eval&#x27;</span>, <span class="string">&#x27;exec&#x27;</span>, <span class="string">&#x27;subprocess&#x27;</span>,</span><br><span class="line">        <span class="string">&#x27;builtins&#x27;</span>, <span class="string">&#x27;globals&#x27;</span>, <span class="string">&#x27;getattr&#x27;</span>, <span class="string">&#x27;setattr&#x27;</span>,</span><br><span class="line">        <span class="string">&#x27;config&#x27;</span>, <span class="string">&#x27;request&#x27;</span>, <span class="string">&#x27;lipsum&#x27;</span>, <span class="string">&#x27;cycler&#x27;</span>, <span class="string">&#x27;joiner&#x27;</span>, <span class="string">&#x27;namespace&#x27;</span>,</span><br><span class="line">        <span class="string">&#x27;mro&#x27;</span>, <span class="string">&#x27;base&#x27;</span>, <span class="string">&#x27;init&#x27;</span>,</span><br><span class="line">    ]</span><br><span class="line">    lower = template_str.lower()</span><br><span class="line">    <span class="keyword">for</span> word <span class="keyword">in</span> blacklist:</span><br><span class="line">        <span class="keyword">if</span> word.lower() <span class="keyword">in</span> lower:</span><br><span class="line">            <span class="keyword">return</span> <span class="literal">None</span></span><br><span class="line">    <span class="keyword">return</span> template_str</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/&#x27;</span></span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">index</span>():</span><br><span class="line">    user = get_current_user()</span><br><span class="line">    <span class="keyword">return</span> render_template(<span class="string">&#x27;index.html&#x27;</span>, user=user)</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/register&#x27;</span>, methods=[<span class="string">&#x27;GET&#x27;</span>, <span class="string">&#x27;POST&#x27;</span>]</span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">register</span>():</span><br><span class="line">    <span class="keyword">if</span> request.method == <span class="string">&#x27;GET&#x27;</span>:</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;register.html&#x27;</span>)</span><br><span class="line">    username = request.form.get(<span class="string">&#x27;username&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">    password = request.form.get(<span class="string">&#x27;password&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> username <span class="keyword">or</span> <span class="keyword">not</span> password:</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;register.html&#x27;</span>, error=<span class="string">&#x27;Username and password are required&#x27;</span>)</span><br><span class="line">    <span class="keyword">if</span> <span class="built_in">len</span>(username) &lt; <span class="number">3</span> <span class="keyword">or</span> <span class="built_in">len</span>(password) &lt; <span class="number">4</span>:</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;register.html&#x27;</span>, error=<span class="string">&#x27;Username must be at least 3 characters, password at least 4&#x27;</span>)</span><br><span class="line">    conn = get_db()</span><br><span class="line">    <span class="keyword">try</span>:</span><br><span class="line">        conn.execute(<span class="string">&quot;INSERT INTO users (username, password) VALUES (?, ?)&quot;</span>,</span><br><span class="line">                     (username, hash_password(password)))</span><br><span class="line">        conn.commit()</span><br><span class="line">    <span class="keyword">except</span> sqlite3.IntegrityError:</span><br><span class="line">        conn.close()</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;register.html&#x27;</span>, error=<span class="string">&#x27;Username already exists&#x27;</span>)</span><br><span class="line">    conn.close()</span><br><span class="line">    <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;login&#x27;</span>))</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/login&#x27;</span>, methods=[<span class="string">&#x27;GET&#x27;</span>, <span class="string">&#x27;POST&#x27;</span>]</span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">login</span>():</span><br><span class="line">    <span class="keyword">if</span> request.method == <span class="string">&#x27;GET&#x27;</span>:</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;login.html&#x27;</span>)</span><br><span class="line">    username = request.form.get(<span class="string">&#x27;username&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">    password = request.form.get(<span class="string">&#x27;password&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> username <span class="keyword">or</span> <span class="keyword">not</span> password:</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;login.html&#x27;</span>, error=<span class="string">&#x27;Username and password are required&#x27;</span>)</span><br><span class="line">    conn = get_db()</span><br><span class="line">    user = conn.execute(<span class="string">&quot;SELECT * FROM users WHERE username = ? AND password = ?&quot;</span>,</span><br><span class="line">                        (username, hash_password(password))).fetchone()</span><br><span class="line">    conn.close()</span><br><span class="line">    <span class="keyword">if</span> user:</span><br><span class="line">        token = create_token(user[<span class="string">&#x27;username&#x27;</span>], user[<span class="string">&#x27;role&#x27;</span>])</span><br><span class="line">        resp = make_response(redirect(url_for(<span class="string">&#x27;dashboard&#x27;</span>)))</span><br><span class="line">        resp.set_cookie(<span class="string">&#x27;token&#x27;</span>, token)</span><br><span class="line">        <span class="keyword">return</span> resp</span><br><span class="line">    <span class="keyword">return</span> render_template(<span class="string">&#x27;login.html&#x27;</span>, error=<span class="string">&#x27;Invalid credentials&#x27;</span>)</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/logout&#x27;</span></span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">logout</span>():</span><br><span class="line">    resp = make_response(redirect(url_for(<span class="string">&#x27;index&#x27;</span>)))</span><br><span class="line">    resp.delete_cookie(<span class="string">&#x27;token&#x27;</span>)</span><br><span class="line">    <span class="keyword">return</span> resp</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/dashboard&#x27;</span></span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">dashboard</span>():</span><br><span class="line">    user = get_current_user()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> user:</span><br><span class="line">        <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;login&#x27;</span>))</span><br><span class="line">    conn = get_db()</span><br><span class="line">    tasks = conn.execute(<span class="string">&quot;SELECT * FROM tasks ORDER BY created_at DESC LIMIT 20&quot;</span>).fetchall()</span><br><span class="line">    conn.close()</span><br><span class="line">    <span class="keyword">return</span> render_template(<span class="string">&#x27;dashboard.html&#x27;</span>, user=user, tasks=tasks)</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/task/create&#x27;</span>, methods=[<span class="string">&#x27;GET&#x27;</span>, <span class="string">&#x27;POST&#x27;</span>]</span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">create_task</span>():</span><br><span class="line">    user = get_current_user()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> user:</span><br><span class="line">        <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;login&#x27;</span>))</span><br><span class="line">    <span class="keyword">if</span> request.method == <span class="string">&#x27;GET&#x27;</span>:</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;create_task.html&#x27;</span>, user=user)</span><br><span class="line">    title = request.form.get(<span class="string">&#x27;title&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">    description = request.form.get(<span class="string">&#x27;description&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">    priority = request.form.get(<span class="string">&#x27;priority&#x27;</span>, <span class="string">&#x27;medium&#x27;</span>)</span><br><span class="line">    team = request.form.get(<span class="string">&#x27;team&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">    assigned_to = request.form.get(<span class="string">&#x27;assigned_to&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> title:</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;create_task.html&#x27;</span>, user=user, error=<span class="string">&#x27;Title is required&#x27;</span>)</span><br><span class="line">    conn = get_db()</span><br><span class="line">    conn.execute(<span class="string">&quot;INSERT INTO tasks (title, description, priority, team, assigned_to, created_by) VALUES (?, ?, ?, ?, ?, ?)&quot;</span>,</span><br><span class="line">                 (title, description, priority, team, assigned_to, user[<span class="string">&#x27;username&#x27;</span>]))</span><br><span class="line">    conn.commit()</span><br><span class="line">    conn.close()</span><br><span class="line">    <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;dashboard&#x27;</span>))</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/task/search&#x27;</span></span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">search_task</span>():</span><br><span class="line">    user = get_current_user()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> user:</span><br><span class="line">        <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;login&#x27;</span>))</span><br><span class="line">    keyword = request.args.get(<span class="string">&#x27;keyword&#x27;</span>, <span class="string">&#x27;&#x27;</span>)</span><br><span class="line">    tasks = []</span><br><span class="line">    <span class="keyword">if</span> keyword:</span><br><span class="line">        keyword = sql_filter(keyword)</span><br><span class="line">        conn = get_db()</span><br><span class="line">        query = <span class="string">&quot;SELECT * FROM tasks WHERE title LIKE &#x27;%&quot;</span> + keyword + <span class="string">&quot;%&#x27; OR description LIKE &#x27;%&quot;</span> + keyword + <span class="string">&quot;%&#x27;&quot;</span></span><br><span class="line">        <span class="keyword">try</span>:</span><br><span class="line">            tasks = conn.execute(query).fetchall()</span><br><span class="line">        <span class="keyword">except</span> Exception:</span><br><span class="line">            tasks = []</span><br><span class="line">        conn.close()</span><br><span class="line">    <span class="keyword">return</span> render_template(<span class="string">&#x27;search.html&#x27;</span>, user=user, tasks=tasks, keyword=keyword)</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/admin/notifications&#x27;</span>, methods=[<span class="string">&#x27;GET&#x27;</span>, <span class="string">&#x27;POST&#x27;</span>]</span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">admin_notifications</span>():</span><br><span class="line">    user = get_current_user()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> user <span class="keyword">or</span> user.get(<span class="string">&#x27;role&#x27;</span>) != <span class="string">&#x27;admin&#x27;</span>:</span><br><span class="line">        <span class="keyword">return</span> jsonify(&#123;<span class="string">&#x27;error&#x27;</span>: <span class="string">&#x27;Admin access required&#x27;</span>&#125;), <span class="number">403</span></span><br><span class="line">    <span class="keyword">if</span> request.method == <span class="string">&#x27;GET&#x27;</span>:</span><br><span class="line">        conn = get_db()</span><br><span class="line">        notifications = conn.execute(<span class="string">&quot;SELECT * FROM notifications ORDER BY created_at DESC&quot;</span>).fetchall()</span><br><span class="line">        conn.close()</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;notifications.html&#x27;</span>, user=user, notifications=notifications)</span><br><span class="line">    template_content = request.form.get(<span class="string">&#x27;template&#x27;</span>, <span class="string">&#x27;&#x27;</span>).strip()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> template_content:</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;notifications.html&#x27;</span>, user=user, notifications=[], error=<span class="string">&#x27;Template content is required&#x27;</span>)</span><br><span class="line">    filtered = ssti_filter(template_content)</span><br><span class="line">    <span class="keyword">if</span> filtered <span class="keyword">is</span> <span class="literal">None</span>:</span><br><span class="line">        <span class="keyword">return</span> render_template(<span class="string">&#x27;notifications.html&#x27;</span>, user=user, notifications=[], error=<span class="string">&#x27;Template contains forbidden keywords&#x27;</span>)</span><br><span class="line">    conn = get_db()</span><br><span class="line">    conn.execute(<span class="string">&quot;INSERT INTO notifications (template, created_by) VALUES (?, ?)&quot;</span>,</span><br><span class="line">                 (template_content, user[<span class="string">&#x27;username&#x27;</span>]))</span><br><span class="line">    conn.commit()</span><br><span class="line">    conn.close()</span><br><span class="line">    <span class="keyword">try</span>:</span><br><span class="line">        rendered = render_template_string(template_content)</span><br><span class="line">    <span class="keyword">except</span> Exception <span class="keyword">as</span> e:</span><br><span class="line">        rendered = <span class="string">&quot;Template rendering error&quot;</span></span><br><span class="line">    <span class="keyword">return</span> render_template(<span class="string">&#x27;notifications.html&#x27;</span>, user=user, notifications=[], preview=rendered)</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/api/tasks&#x27;</span>, methods=[<span class="string">&#x27;GET&#x27;</span>]</span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">api_tasks</span>():</span><br><span class="line">    user = get_current_user()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> user:</span><br><span class="line">        <span class="keyword">return</span> jsonify(&#123;<span class="string">&#x27;error&#x27;</span>: <span class="string">&#x27;Authentication required&#x27;</span>&#125;), <span class="number">401</span></span><br><span class="line">    conn = get_db()</span><br><span class="line">    tasks = conn.execute(<span class="string">&quot;SELECT * FROM tasks ORDER BY created_at DESC&quot;</span>).fetchall()</span><br><span class="line">    conn.close()</span><br><span class="line">    result = [<span class="built_in">dict</span>(t) <span class="keyword">for</span> t <span class="keyword">in</span> tasks]</span><br><span class="line">    <span class="keyword">return</span> jsonify(result)</span><br><span class="line"></span><br><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/api/task/&lt;int:task_id&gt;&#x27;</span>, methods=[<span class="string">&#x27;GET&#x27;</span>]</span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">api_task_detail</span>(<span class="params">task_id</span>):</span><br><span class="line">    user = get_current_user()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> user:</span><br><span class="line">        <span class="keyword">return</span> jsonify(&#123;<span class="string">&#x27;error&#x27;</span>: <span class="string">&#x27;Authentication required&#x27;</span>&#125;), <span class="number">401</span></span><br><span class="line">    conn = get_db()</span><br><span class="line">    task = conn.execute(<span class="string">&quot;SELECT * FROM tasks WHERE id = ?&quot;</span>, (task_id,)).fetchone()</span><br><span class="line">    conn.close()</span><br><span class="line">    <span class="keyword">if</span> task:</span><br><span class="line">        <span class="keyword">return</span> jsonify(<span class="built_in">dict</span>(task))</span><br><span class="line">    <span class="keyword">return</span> jsonify(&#123;<span class="string">&#x27;error&#x27;</span>: <span class="string">&#x27;Task not found&#x27;</span>&#125;), <span class="number">404</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">if</span> __name__ == <span class="string">&#x27;__main__&#x27;</span>:</span><br><span class="line">    init_db()</span><br><span class="line">    app.run(host=<span class="string">&#x27;0.0.0.0&#x27;</span>, port=<span class="number">80</span>)</span><br></pre></td></tr></table></figure></div>
+
+<p>这道题本身是没给源码的，是黑盒环境</p>
+<h3 id="攻击-1"><a href="#攻击-1" class="headerlink" title="攻击"></a>攻击</h3><p>主要漏洞点有两个：<code>/task/search</code>接口的<code>keyword</code>参数存在SQL注入，通过SQL注入后可拿到admin的JWT KEY即可伪造admin权限访问<code>/admin/notifications</code>接口，<code>template</code>参数可打SSTI</p>
+<p>需要注意的是SQL注入和SSTI都有WAF，SQL注入处是将关键字置空，可用双写进行绕过；SSTI处依然没有过滤<code>+</code>，可用拼接进行绕过，和上一题类似</p>
+<h3 id="防御"><a href="#防御" class="headerlink" title="防御"></a>防御</h3><p>当时比赛试了很多方法，但是一直显示错误，没招了</p>
+<p>SQL注入处可用参数化查询，删除 <code>sql_filter</code>，改用 <code>?</code> 占位符：</p>
+<div class="highlight-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">@app.route(<span class="params"><span class="string">&#x27;/task/search&#x27;</span></span>)</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">search_task</span>():</span><br><span class="line">    user = get_current_user()</span><br><span class="line">    <span class="keyword">if</span> <span class="keyword">not</span> user:</span><br><span class="line">        <span class="keyword">return</span> redirect(url_for(<span class="string">&#x27;login&#x27;</span>))</span><br><span class="line">    keyword = request.args.get(<span class="string">&#x27;keyword&#x27;</span>, <span class="string">&#x27;&#x27;</span>)</span><br><span class="line">    tasks = []</span><br><span class="line">    <span class="keyword">if</span> keyword:</span><br><span class="line">        <span class="comment"># 只处理 LIKE 通配符语义，不承担防注入职责</span></span><br><span class="line">        escaped = keyword.replace(<span class="string">&#x27;\\&#x27;</span>, <span class="string">&#x27;\\\\&#x27;</span>).replace(<span class="string">&#x27;%&#x27;</span>, <span class="string">&#x27;\\%&#x27;</span>).replace(<span class="string">&#x27;_&#x27;</span>, <span class="string">&#x27;\\_&#x27;</span>)</span><br><span class="line">        like = <span class="string">f&quot;%<span class="subst">&#123;escaped&#125;</span>%&quot;</span></span><br><span class="line">        conn = get_db()</span><br><span class="line">        query = (</span><br><span class="line">            <span class="string">&quot;SELECT * FROM tasks &quot;</span></span><br><span class="line">            <span class="string">&quot;WHERE title LIKE ? ESCAPE &#x27;\\&#x27; OR description LIKE ? ESCAPE &#x27;\\&#x27;&quot;</span></span><br><span class="line">        )</span><br><span class="line">        <span class="keyword">try</span>:</span><br><span class="line">            tasks = conn.execute(query, (like, like)).fetchall()</span><br><span class="line">        <span class="keyword">except</span> Exception:</span><br><span class="line">            tasks = []</span><br><span class="line">        conn.close()</span><br><span class="line">    <span class="keyword">return</span> render_template(<span class="string">&#x27;search.html&#x27;</span>, user=user, tasks=tasks, keyword=keyword)</span><br></pre></td></tr></table></figure></div>
+
+<p>SSTI处只进行变量替换，不要用 Jinja2 渲染用户输入</p>
+<div class="highlight-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> string <span class="keyword">import</span> Template</span><br><span class="line">rendered = Template(template_content).safe_substitute(</span><br><span class="line">    username=user[<span class="string">&#x27;username&#x27;</span>], now=time.strftime(<span class="string">&#x27;%Y-%m-%d %H:%M:%S&#x27;</span>)</span><br><span class="line">)</span><br></pre></td></tr></table></figure></div>
+
+<h2 id="AWDP7-青梧文库协作平台"><a href="#AWDP7-青梧文库协作平台" class="headerlink" title="AWDP7-青梧文库协作平台"></a>AWDP7-青梧文库协作平台</h2><p>这题给了源码</p>
+<h3 id="攻击-2"><a href="#攻击-2" class="headerlink" title="攻击"></a>攻击</h3><p>主要漏洞点在<code>sql_helper.php</code>处存在SQL注入，<code>qb_like()</code>没有转义单引号，可进行SQL语句拼接</p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261229135934537.png"
+                      alt="image-20261229135934537"
+                ></p>
+<p><code>$kw</code>对应参数<code>q</code></p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261229140448777.png"
+                      alt="image-20261229140448777"
+                ></p>
+<p>可打union注入</p>
+<h3 id="防御-1"><a href="#防御-1" class="headerlink" title="防御"></a>防御</h3><p><code>qb_like()</code>补上单引号转义</p>
+<div class="highlight-container" data-rel="Php"><figure class="iseeu highlight php"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="keyword">function</span> <span class="title">qb_like</span>(<span class="params"><span class="variable">$keyword</span>, <span class="variable">$both</span> = <span class="literal">true</span></span>)</span></span><br><span class="line"><span class="function"></span>&#123;</span><br><span class="line">    <span class="variable">$kw</span> = (<span class="keyword">string</span>)<span class="variable">$keyword</span>;</span><br><span class="line">    <span class="comment">// 先转义 LIKE 通配符（反斜杠必须先处理）</span></span><br><span class="line">    <span class="variable">$kw</span> = <span class="title function_ invoke__">str_replace</span>(<span class="keyword">array</span>(<span class="string">&#x27;\\&#x27;</span>, <span class="string">&#x27;%&#x27;</span>, <span class="string">&#x27;_&#x27;</span>), <span class="keyword">array</span>(<span class="string">&#x27;\\\\&#x27;</span>, <span class="string">&#x27;\\%&#x27;</span>, <span class="string">&#x27;\\_&#x27;</span>), <span class="variable">$kw</span>);</span><br><span class="line">    <span class="comment">// 再用标准 SQL 方式转义单引号，不依赖反斜杠</span></span><br><span class="line">    <span class="variable">$kw</span> = <span class="title function_ invoke__">str_replace</span>(<span class="string">&quot;&#x27;&quot;</span>, <span class="string">&quot;&#x27;&#x27;&quot;</span>, <span class="variable">$kw</span>);</span><br><span class="line"></span><br><span class="line">    <span class="keyword">if</span> (<span class="variable">$both</span>) &#123;</span><br><span class="line">        <span class="keyword">return</span> <span class="string">&quot;&#x27;%&quot;</span> . <span class="variable">$kw</span> . <span class="string">&quot;%&#x27;&quot;</span>;</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">return</span> <span class="string">&quot;&#x27;&quot;</span> . <span class="variable">$kw</span> . <span class="string">&quot;%&#x27;&quot;</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure></div>
+
+<h1 id="渗透"><a href="#渗透" class="headerlink" title="渗透"></a>渗透</h1><p>环境开放了个80端口的web服务和一个9000端口的MiniO</p>
+<p>访问80端口ctrl+u看下源码找到flag1</p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261228174857658.png"
+                      alt="image-20261228174857658"
+                ></p>
+<p>随波逐流解码一下</p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261228174831970.png"
+                      alt="image-20261228174831970"
+                ></p>
+<p>入驻处用BP抓一下包，在app.js中发现了<code>/api/feedback</code>接口</p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261227093711624.png"
+                      alt="image-20261227093711624"
+                ></p>
+<p><code>name</code>参数存在SSTI，无任何过滤，RCE后发现是root权限</p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261227112731387.png"
+                      alt="image-20261227112731387"
+                ></p>
+<p>本以为是我登神之路的开端，没想到是结局。RCE是在Docker容器内，后续渗透需要逃逸出去，Redis和MySQL等服务也运行在宿主机上，对Docker逃逸方面没怎么研究过，后面得补补这方面的知识了</p>
+<p>事已至此只能先拿完容器内的所以flag了</p>
+<p>在<code>/app/app.py</code>源码里有flag2<code>CTF_FLAG = &quot;flag2&#123;ac73dcf1d47132e7b8574382dbb4d187&#125;&quot;</code></p>
+<p>在<code>/app/flag3</code>里有flag3：<code>flag3&#123;c9f6e3b2a8d1f7e4c5b9d6a2e8f3c7b1&#125;</code></p>
+<p>在<code>/app/data/</code>目录下还有两个文件，一个是日志.log文件，一个是数据库.db文件（Tips:直接cat文件内容过大，可用用重定向到静态目录的方式如：cat data&#x2F;xx.log &gt; static&#x2F;1.log直接访问下载即可）</p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261229143917811.png"
+                      alt="image-20261229143917811"
+                ></p>
+<p>下载到本地后，先看看db文件里面有什么</p>
+<p>有个flag2</p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261229144046207.png"
+                      alt="image-20261229144046207"
+                ></p>
+<p>在<code>system_config</code>有MiniO的AK&#x2F;SK</p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261229144014423.png"
+                      alt="image-20261229144014423"
+                ></p>
+<p>通过SigV4 签名访问 9000 端口 MinIO，在 backup bucket 的 config (<a class="link"   target="_blank" rel="noopener" href="http://192.168.18.20:9000/backup/config)%E5%AF%B9%E8%B1%A1%E4%B8%AD%E8%AF%BB%E5%8F%96%E5%88%B0" >http://192.168.18.20:9000/backup/config)对象中读取到 <i class="fa-regular fa-arrow-up-right-from-square fa-sm"></i></a> flag4</p>
+<p><code>flag4&#123;7e2a4f8c1b6d3e9f5c8a2d7e4b6f1c9d&#125;</code></p>
+<h1 id="应急响应"><a href="#应急响应" class="headerlink" title="应急响应"></a>应急响应</h1><p>解了两题：攻击者源IP、后台爆破次数</p>
+<p>在日志文件中可用看到一个公网IP，且发起了目录爆破，即可锁定攻击者源IP为<code>103.88.46.26</code></p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261229144620524.png"
+                      alt="image-20261229144620524"
+                ></p>
+<p>在下面发现了对后台爆破的日志</p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261229144710647.png"
+                      alt="image-20261229144710647"
+                ></p>
+<p>全部copy下来再粘贴到新的记事本中，鼠标点到最后一行即可统计出爆破次数为<code>2387</code></p>
+<p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/../images/image-20261229145002706.png"
+                      alt="image-20261229145002706"
+                ></p>
+
+        </div>
+
+        
+            <div class="post-copyright-info w-full my-8 px-2 sm:px-6 md:px-8">
+                <div class="article-copyright-info-container">
+    <ul>
+        <li><strong>Title:</strong> 第五届中国研究生网络安全创新大赛决赛 WP</li>
+        <li><strong>Author:</strong> xiaolaisec</li>
+        <li><strong>Created at
+                :</strong> 2026-12-29 12:56:11</li>
+        
+            <li>
+                <strong>Updated at
+                    :</strong> 2026-12-29 14:57:11
+            </li>
+        
+        <li>
+            <strong>Link:</strong> https://redefine.ohevan.com/2026/12/29/第五届中国研究生网络安全创新大赛决赛-WP/
+        </li>
+        <li>
+            <strong>
+                License:
+            </strong>
+            
+
+            
+                This work is licensed under <a class="license" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0">CC BY-NC-SA 4.0</a>.
+            
+        </li>
+    </ul>
+</div>
+
+            </div>
+        
+
+        
+            <ul class="post-tags-box text-lg mt-1.5 flex-wrap justify-center flex md:hidden">
+                
+                    <li class="tag-item mx-0.5">
+                        <a href="/tags/CTF/">#CTF</a>&nbsp;
+                    </li>
+                
+                    <li class="tag-item mx-0.5">
+                        <a href="/tags/PHP/">#PHP</a>&nbsp;
+                    </li>
+                
+                    <li class="tag-item mx-0.5">
+                        <a href="/tags/Python/">#Python</a>&nbsp;
+                    </li>
+                
+                    <li class="tag-item mx-0.5">
+                        <a href="/tags/AWDP/">#AWDP</a>&nbsp;
+                    </li>
+                
+            </ul>
+        
+
+        
+
+        
+            <div class="article-nav my-8 flex justify-between items-center px-2 sm:px-6 md:px-8">
+                
+                
+                    <div class="article-next border-border-color shadow-redefine-flat shadow-shadow-color-2 rounded-medium px-4 py-2 hover:shadow-redefine-flat-hover hover:shadow-shadow-color-2">
+                        <a class="next"
+                        rel="next"
+                        href="/2026/05/13/ACTF2026%20WP/"
+                        >
+                            <span class="title flex justify-center items-center">
+                                <span class="post-nav-title-item">ACTF2026 WP</span>
+                                <span class="post-nav-item">Next posts</span>
+                            </span>
+                            <span class="right arrow-icon flex justify-center items-center">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </span>
+                        </a>
+                    </div>
+                
+            </div>
+        
+
+
+        
+            <div class="comment-container px-2 sm:px-6 md:px-8 pb-8">
+                <div class="comments-container mt-10 w-full ">
+    <div id="comment-anchor" class="w-full h-2.5"></div>
+    <div class="comment-area-title w-full my-1.5 md:my-2.5 text-xl md:text-3xl font-bold">
+        Comments
+    </div>
+    
+
+        
+            
+    <div id="waline"></div>
+    <script type="module" data-swup-reload-script>
+      import { init } from '/js/libs/waline.mjs';
+
+      function loadWaline() {
+        init({
+          el: '#waline',
+          serverURL: 'https://example.example.com',
+          lang: 'zh-CN',
+          dark: 'body[class~="dark-mode"]',
+          requiredMeta: ['nick', 'mail'],
+          emoji: [],
+          
+          
+        });
+      }
+
+      if (typeof swup !== 'undefined') {
+        loadWaline();
+      } else {
+        window.addEventListener('DOMContentLoaded', loadWaline);
+      }
+    </script>
+
+
+
+        
+    
+</div>
+
+            </div>
+        
+    </div>
+
+    
+        <div class="toc-content-container">
+            <div class="post-toc-wrap">
+    <div class="post-toc">
+        <div class="toc-title">On this page</div>
+        <div class="page-title">第五届中国研究生网络安全创新大赛决赛 WP</div>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#AWDP"><span class="nav-text">AWDP</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#AWDP3-NoteGenie"><span class="nav-text">AWDP3-NoteGenie</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%94%BB%E5%87%BB"><span class="nav-text">攻击</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BF%AE%E5%A4%8D"><span class="nav-text">修复</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#AWDP4-TaskBridge"><span class="nav-text">AWDP4-TaskBridge</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%94%BB%E5%87%BB-1"><span class="nav-text">攻击</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%98%B2%E5%BE%A1"><span class="nav-text">防御</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#AWDP7-%E9%9D%92%E6%A2%A7%E6%96%87%E5%BA%93%E5%8D%8F%E4%BD%9C%E5%B9%B3%E5%8F%B0"><span class="nav-text">AWDP7-青梧文库协作平台</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%94%BB%E5%87%BB-2"><span class="nav-text">攻击</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%98%B2%E5%BE%A1-1"><span class="nav-text">防御</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B8%97%E9%80%8F"><span class="nav-text">渗透</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94"><span class="nav-text">应急响应</span></a></li></ol>
+
+    </div>
+</div>
+        </div>
+    
+</div>
+
+
+
+                
+
+            </div>
+
+            
+
+        </div>
+
+        <div class="main-content-footer">
+            <footer class="footer mt-5 py-5 h-auto text-base text-third-text-color relative border-t-2 border-t-border-color">
+    <div class="info-container py-3 text-center">
+        
+        <div class="text-center">
+            &copy;
+            
+              <span>2022</span>
+              -
+            
+            2026&nbsp;&nbsp;<i class="fa-solid fa-heart fa-beat" style="--fa-animation-duration: 0.5s; color: #f54545"></i>&nbsp;&nbsp;<a href="/">xiaolaisec</a>
+        </div>
+        
+            <script data-swup-reload-script src="https://cn.vercount.one/js"></script>
+            <div class="relative text-center lg:absolute lg:right-[20px] lg:top-1/2 lg:-translate-y-1/2 lg:text-right">
+                
+                    <span id="busuanzi_container_site_uv" class="lg:!block">
+                        <span class="text-sm">VISITOR COUNT</span>
+                        <span id="busuanzi_value_site_uv"></span>
+                    </span>
+                
+                
+                    <span id="busuanzi_container_site_pv" class="lg:!block">
+                        <span class="text-sm">TOTAL PAGE VIEWS</span>
+                        <span id="busuanzi_value_site_pv"></span>
+                    </span>
+                
+            </div>
+        
+        <div class="relative text-center lg:absolute lg:left-[20px] lg:top-1/2 lg:-translate-y-1/2 lg:text-left">
+            <span class="lg:block text-sm">POWERED BY <?xml version="1.0" encoding="utf-8"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg class="relative top-[2px] inline-block align-baseline" version="1.1" id="圖層_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="1rem" height="1rem" viewBox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve"><path fill="#0E83CD" d="M256.4,25.8l-200,115.5L56,371.5l199.6,114.7l200-115.5l0.4-230.2L256.4,25.8z M349,354.6l-18.4,10.7l-18.6-11V275H200v79.6l-18.4,10.7l-18.6-11v-197l18.5-10.6l18.5,10.8V237h112v-79.6l18.5-10.6l18.5,10.8V354.6z"/></svg><a target="_blank" class="text-base" href="https://hexo.io">Hexo</a></span>
+            <span class="text-sm lg:block">THEME&nbsp;<a class="text-base" target="_blank" href="https://github.com/EvanNotFound/hexo-theme-redefine">Redefine v2.6.0</a></span>
+        </div>
+        
+        
+            <div>
+                Blog up for <span class="odometer" id="runtime_days" ></span> days <span class="odometer" id="runtime_hours"></span> hrs <span class="odometer" id="runtime_minutes"></span> Min <span class="odometer" id="runtime_seconds"></span> Sec
+            </div>
+        
+        
+            <script data-swup-reload-script>
+                try {
+                    function odometer_init() {
+                    const elements = document.querySelectorAll('.odometer');
+                    elements.forEach(el => {
+                        new Odometer({
+                            el,
+                            format: '( ddd).dd',
+                            duration: 200
+                        });
+                    });
+                    }
+                    odometer_init();
+                } catch (error) {}
+            </script>
+        
+        
+        
+    </div>  
+</footer>
+        </div>
+    </div>
+
+    
+        <div class="post-tools">
+            <div class="post-tools-container">
+    <ul class="article-tools-list">
+        <!-- TOC aside toggle -->
+        
+            <li class="right-bottom-tools page-aside-toggle">
+                <i class="fa-regular fa-outdent"></i>
+            </li>
+        
+
+        <!-- go comment -->
+        
+            <li class="go-comment">
+                <i class="fa-regular fa-comments"></i>
+            </li>
+        
+    </ul>
+</div>
+
+        </div>
+    
+
+    <div class="right-side-tools-container">
+        <div class="side-tools-container">
+    <ul class="hidden-tools-list">
+        <li class="right-bottom-tools tool-font-adjust-plus flex justify-center items-center">
+            <i class="fa-regular fa-magnifying-glass-plus"></i>
+        </li>
+
+        <li class="right-bottom-tools tool-font-adjust-minus flex justify-center items-center">
+            <i class="fa-regular fa-magnifying-glass-minus"></i>
+        </li>
+
+        <li class="right-bottom-tools tool-dark-light-toggle flex justify-center items-center">
+            <i class="fa-regular fa-moon"></i>
+        </li>
+
+        <!-- rss -->
+        
+
+        
+
+        <li class="right-bottom-tools tool-scroll-to-bottom flex justify-center items-center">
+            <i class="fa-regular fa-arrow-down"></i>
+        </li>
+    </ul>
+
+    <ul class="visible-tools-list">
+        <li class="right-bottom-tools toggle-tools-list flex justify-center items-center">
+            <i class="fa-regular fa-cog fa-spin"></i>
+        </li>
+        
+            <li class="right-bottom-tools tool-scroll-to-top flex justify-center items-center">
+                <i class="arrow-up fas fa-arrow-up"></i>
+                <span class="percent"></span>
+            </li>
+        
+        
+    </ul>
+</div>
+
+    </div>
+
+    <div class="image-viewer-container">
+    <img src="">
+</div>
+
+
+    
+
+</main>
+
+
+    
+<script src="/js/libs/Swup.min.js"></script>
+
+<script src="/js/libs/SwupSlideTheme.min.js"></script>
+
+<script src="/js/libs/SwupScriptsPlugin.min.js"></script>
+
+<script src="/js/libs/SwupProgressPlugin.min.js"></script>
+
+<script src="/js/libs/SwupScrollPlugin.min.js"></script>
+
+<script src="/js/libs/SwupPreloadPlugin.min.js"></script>
+
+<script>
+    const swup = new Swup({
+        plugins: [
+            new SwupScriptsPlugin({
+                optin: true,
+            }),
+            new SwupProgressPlugin(),
+            new SwupScrollPlugin({
+                offset: 80,
+            }),
+            new SwupSlideTheme({
+                mainElement: ".main-content-body",
+            }),
+            new SwupPreloadPlugin(),
+        ],
+        containers: ["#swup"],
+    });
+</script>
+
+
+
+
+
+
+
+<script src="/js/tools/imageViewer.js" type="module"></script>
+
+<script src="/js/utils.js" type="module"></script>
+
+<script src="/js/main.js" type="module"></script>
+
+<script src="/js/layouts/navbarShrink.js" type="module"></script>
+
+<script src="/js/tools/scrollTopBottom.js" type="module"></script>
+
+<script src="/js/tools/lightDarkSwitch.js" type="module"></script>
+
+<script src="/js/layouts/categoryList.js" type="module"></script>
+
+
+
+
+
+    
+<script src="/js/tools/codeBlock.js" type="module"></script>
+
+
+
+
+    
+<script src="/js/layouts/lazyload.js" type="module"></script>
+
+
+
+
+    
+<script src="/js/tools/runtime.js"></script>
+
+    
+<script src="/js/libs/odometer.min.js"></script>
+
+    
+<link rel="stylesheet" href="/assets/odometer-theme-minimal.css">
+
+
+
+
+  
+<script src="/js/libs/Typed.min.js"></script>
+
+  
+<script src="/js/plugins/typed.js" type="module"></script>
+
+
+
+
+
+
+
+
+
+<div class="post-scripts" data-swup-reload-script>
+    
+        
+<script src="/js/tools/tocToggle.js" type="module"></script>
+
+<script src="/js/layouts/toc.js" type="module"></script>
+
+<script src="/js/plugins/tabs.js" type="module"></script>
+
+    
+</div>
+
+
+</body>
+</html>
